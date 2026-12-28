@@ -3056,5 +3056,16 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             Exit Projector Mode (ESC)
         </button>
     </div>
+    <script>
+window.addEventListener('DOMContentLoaded', async () => {
+  try {
+    const r = await fetch('./data.json?v=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) return;
+    const d = await r.json();
+    window.SRSO_LIVE_DATA = d;
+    console.log('LIVE DATA READY:', Object.keys(d));
+  } catch (e) {}
+});
+</script>
 </body>
 </html>
