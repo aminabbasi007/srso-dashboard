@@ -3063,9 +3063,26 @@ window.addEventListener('DOMContentLoaded', async () => {
     if (!r.ok) return;
     const d = await r.json();
     window.SRSO_LIVE_DATA = d;
-    console.log('LIVE DATA READY:', Object.keys(d));
-  } catch (e) {}
+
+    const possibleKeys = ['srso_dashboard_data', 'srso_data', 'srso_backup', 'SRSO_DATA'];
+    let matched = false;
+    for (const k of Object.keys(localStorage)) {
+      if (k.toLowerCase().includes('srso')) {
+        localStorage.setItem(k, JSON.stringify(d));
+        matched = true;
+      }
+    }
+    if (!matched) {
+      localStorage.setItem(possibleKeys[0], JSON.stringify(d));
+    }
+
+    if (typeof loadStorage === 'function') loadStorage();
+    if (typeof renderAll === 'function') renderAll();
+  } catch (e) {
+    console.warn('Auto load failed:', e);
+  }
 });
 </script>
+
 </body>
 </html>
