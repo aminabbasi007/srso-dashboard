@@ -7,6 +7,17 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        if (typeof Chart === "undefined") {
+            const s = document.createElement("script");
+            s.src = "https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js";
+            s.onload = () => {
+                if (typeof renderCharts === "function" && !document.getElementById("panel-analytics").classList.contains("hidden")) renderCharts();
+                if (typeof renderYearlyDashboard === "function" && !document.getElementById("panel-yearly").classList.contains("hidden")) renderYearlyDashboard();
+            };
+            document.head.appendChild(s);
+        }
+    </script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
     <style>
         body {
@@ -1482,7 +1493,7 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                     saveStorage();
                     renderAll();
                     if (!document.getElementById('panel-analytics').classList.contains('hidden')) renderCharts();
-                    if (!document.getElementById('panel-yearly').classList.contains('hidden')) renderYearlyDashboard();
+                    if (!document.getElementById('panel-yearly').classList.contains('hidden')) { renderYearlyDashboard(); setTimeout(renderYearlyDashboard, 120); }
                     if (!document.getElementById('panel-reconcile').classList.contains('hidden')) renderReconciliation();
                     if (!document.getElementById('panel-par').classList.contains('hidden')) renderPARReport();
                     if (typeof showToast === 'function') showToast('Live data.json auto-loaded.', 'success');
@@ -2764,6 +2775,11 @@ th, td { border-bottom: 1px solid #f2e8dc; }
         function renderYearlyDashboard() {
             const tbody = document.getElementById('yearlyDashboardBody');
             if (!tbody) return;
+            if (typeof Chart === 'undefined') {
+                setTimeout(renderYearlyDashboard, 250);
+                return;
+            }
+            if (!tbody) return;
             const slots = getVisibleSlots();
             const scopeLabel = activeZoneView === 'HO' ? 'Head Office (1–21)' : (activeZoneView === 'SUK' ? 'Zone Sukkur (1–11)' : 'Zone Hyderabad (12–21)');
             const badge = document.getElementById('yearlyZoneScopeBadge');
@@ -2890,7 +2906,7 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                     : `All ${items.length} branches included in chart.`;
             }
             const canvas = document.getElementById('chartYearlyODBranches');
-            if (canvas) {
+            if (canvas && typeof Chart !== 'undefined') {
                 if (chartYearlyODBranches) chartYearlyODBranches.destroy();
                 chartYearlyODBranches = new Chart(canvas.getContext('2d'), {
                     type: 'bar',
@@ -2932,7 +2948,7 @@ th, td { border-bottom: 1px solid #f2e8dc; }
 
         let activePARMode = 'consolidated';
         function setPARMode(mode) {
-            activePARMode = mode;
+            activePARMode = mode === 'yearly' ? 'yearly' : 'consolidated';
             const cBtn = document.getElementById('parMode-consolidated');
             const yBtn = document.getElementById('parMode-yearly');
             if (cBtn) cBtn.className = 'px-3.5 py-1.5 rounded-xl text-xs font-bold ' + (mode === 'consolidated' ? 'srso-primary-btn' : 'bg-[#f5ede3] text-[#4a321c]');
