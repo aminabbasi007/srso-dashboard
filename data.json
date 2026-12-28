@@ -16294,6 +16294,168 @@
       "expectedBranches": 2
     }
   ],
-  "hoReport": null,
+  "hoReport": {
+    "fileName": "Head Office Report.pdf",
+    "uploadedAt": "12/28/2026, 3:40:05 PM",
+    "branchCount": 1,
+    "totals": {
+      "loans": 1111128,
+      "disbPA": 39167124500,
+      "duesPA": 35387144723,
+      "recoveryPA": 34519371561,
+      "overduePA": 867773162,
+      "notYetDuePA": 2583667172,
+      "overdueClients": 38832,
+      "pct": 2.452227125959636,
+      "recPct": 97.54777287404036,
+      "disbPct": 2.215565153372441
+    },
+    "yearBreakdown": {
+      "2011/12": {
+        "loans": 77073,
+        "disbPA": 1315144000,
+        "duesPA": 1315144000,
+        "recoveryPA": 1285487104,
+        "overduePA": 29656896,
+        "notYetDuePA": 0,
+        "overdueClients": 1983
+      },
+      "2012/13": {
+        "loans": 81940,
+        "disbPA": 1422368000,
+        "duesPA": 1422368000,
+        "recoveryPA": 1378357820,
+        "overduePA": 44010180,
+        "notYetDuePA": 0,
+        "overdueClients": 2605
+      },
+      "2013/14": {
+        "loans": 79348,
+        "disbPA": 1507441000,
+        "duesPA": 1507441000,
+        "recoveryPA": 1400107562,
+        "overduePA": 107333438,
+        "notYetDuePA": 0,
+        "overdueClients": 5771
+      },
+      "2014/15": {
+        "loans": 58394,
+        "disbPA": 1280757000,
+        "duesPA": 1280757000,
+        "recoveryPA": 1260311053,
+        "overduePA": 20445947,
+        "notYetDuePA": -24790,
+        "overdueClients": 1219
+      },
+      "2015/16": {
+        "loans": 62114,
+        "disbPA": 1473104000,
+        "duesPA": 1473104000,
+        "recoveryPA": 1447203857,
+        "overduePA": 25900143,
+        "notYetDuePA": 0,
+        "overdueClients": 1420
+      },
+      "2016/17": {
+        "loans": 64937,
+        "disbPA": 1621437000,
+        "duesPA": 1621437000,
+        "recoveryPA": 1608432153,
+        "overduePA": 13004847,
+        "notYetDuePA": 0,
+        "overdueClients": 857
+      },
+      "2017/18": {
+        "loans": 72848,
+        "disbPA": 2005576000,
+        "duesPA": 2005576000,
+        "recoveryPA": 1994050366,
+        "overduePA": 11525634,
+        "notYetDuePA": 0,
+        "overdueClients": 794
+      },
+      "2018/19": {
+        "loans": 79558,
+        "disbPA": 2433600000,
+        "duesPA": 2433600334,
+        "recoveryPA": 2409382744,
+        "overduePA": 24217590,
+        "notYetDuePA": -334,
+        "overdueClients": 1752
+      },
+      "2019/20": {
+        "loans": 61683,
+        "disbPA": 2012335000,
+        "duesPA": 2012335000,
+        "recoveryPA": 1973398568,
+        "overduePA": 38936432,
+        "notYetDuePA": 0,
+        "overdueClients": 2627
+      },
+      "2020/21": {
+        "loans": 58004,
+        "disbPA": 2011595000,
+        "duesPA": 2011595000,
+        "recoveryPA": 1992243062,
+        "overduePA": 19351938,
+        "notYetDuePA": 0,
+        "overdueClients": 728
+      },
+      "2021/22": {
+        "loans": 81344,
+        "disbPA": 3020765000,
+        "duesPA": 3020765000,
+        "recoveryPA": 2874793291,
+        "overduePA": 145971709,
+        "notYetDuePA": 0,
+        "overdueClients": 5157
+      },
+      "2022/23": {
+        "loans": 60881,
+        "disbPA": 2598797000,
+        "duesPA": 2598797000,
+        "recoveryPA": 2568307784,
+        "overduePA": 30489216,
+        "notYetDuePA": 0,
+        "overdueClients": 1074
+      },
+      "2023/24": {
+        "loans": 74752,
+        "disbPA": 3510543500,
+        "duesPA": 3510543500,
+        "recoveryPA": 3465110701,
+        "overduePA": 45432799,
+        "notYetDuePA": 0,
+        "overdueClients": 1483
+      },
+      "2024/25": {
+        "loans": 81615,
+        "disbPA": 4597910000,
+        "duesPA": 4592550932,
+        "recoveryPA": 4435855443,
+        "overduePA": 156695489,
+        "notYetDuePA": 5359068,
+        "overdueClients": 3772
+      },
+      "2025/26": {
+        "loans": 84143,
+        "disbPA": 5860133500,
+        "duesPA": 4270394076,
+        "recoveryPA": 4117816971,
+        "overduePA": 152577105,
+        "notYetDuePA": 393451609,
+        "overdueClients": 7357
+      },
+      "2026/27": {
+        "loans": 32494,
+        "disbPA": 2495618500,
+        "duesPA": 310736881,
+        "recoveryPA": 308513082,
+        "overduePA": 2223799,
+        "notYetDuePA": 2184881619,
+        "overdueClients": 233
+      }
+    }
+  },
   "hoYearlyReport": null
 }
