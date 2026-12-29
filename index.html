@@ -60,6 +60,15 @@
         .nav-btn-idle:hover {
             background-color: rgba(255,255,255,0.24);
         }
+        .wa-phone-link {
+            color: #fef08a;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+            font-weight: 700;
+        }
+        .wa-phone-link:hover {
+            color: #ffffff;
+        }
         .sindh-district-node {
             cursor: pointer;
             transition: transform 0.18s ease, filter 0.18s ease;
@@ -141,7 +150,6 @@
             .no-print { display: none !important; }
             body { background: #fff; }
         }
-    
         header .srso-logo-box {
             width: 48px !important;
             height: 48px !important;
@@ -161,7 +169,6 @@
             display: block !important;
         }
 
-    
 /* Offline-safe layout & utility fallback (no CDN dependency) */
 *, *::before, *::after { box-sizing: border-box; }
 .hidden { display: none !important; }
@@ -297,7 +304,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
   .xl\:grid-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 }
 
-    
         .risk-badge {
             display: inline-flex;
             align-items: center;
@@ -309,43 +315,14 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             line-height: 1.2;
             vertical-align: middle;
         }
-        .risk-normal {
-            background-color: #dcfce7;
-            color: #166534;
-            border: 1px solid #86efac;
-        }
-        .risk-moderate {
-            background-color: #fef3c7;
-            color: #92400e;
-            border: 1px solid #fcd34d;
-        }
-        .risk-high {
-            background-color: #ffedd5;
-            color: #9a3412;
-            border: 1px solid #fdba74;
-        }
-        .risk-very-high {
-            background-color: #dc2626;
-            color: #ffffff;
-            border: 1px solid #991b1b;
-        }
-        .slot-attached-card {
-            border-color: #16a34a !important;
-            background: linear-gradient(180deg, #f0fdf4 0%, #dcfce7 100%) !important;
-        }
-        .slot-attached-badge {
-            background-color: #15803d !important;
-            color: #ffffff !important;
-        }
-        .slot-replace-btn {
-            background-color: #15803d !important;
-            color: #ffffff !important;
-            border: 1px solid #166534 !important;
-            opacity: 1 !important;
-        }
-        .slot-replace-btn:hover {
-            background-color: #166534 !important;
-        }
+        .risk-normal { background-color: #dcfce7; color: #166534; border: 1px solid #86efac; }
+        .risk-moderate { background-color: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+        .risk-high { background-color: #ffedd5; color: #9a3412; border: 1px solid #fdba74; }
+        .risk-very-high { background-color: #dc2626; color: #ffffff; border: 1px solid #991b1b; }
+        .slot-attached-card { border-color: #16a34a !important; background: linear-gradient(180deg, #f0fdf4 0%, #dcfce7 100%) !important; }
+        .slot-attached-badge { background-color: #15803d !important; color: #ffffff !important; }
+        .slot-replace-btn { background-color: #15803d !important; color: #ffffff !important; border: 1px solid #166534 !important; opacity: 1 !important; }
+        .slot-replace-btn:hover { background-color: #166534 !important; }
         .od-client-btn {
             display: inline-block;
             padding: 2px 8px;
@@ -357,65 +334,17 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             text-decoration: none;
             cursor: pointer;
         }
-        .od-client-btn:hover {
-            background-color: #dc2626;
-            color: #ffffff;
-        }
-
-    
-        .slot-attached-card {
-            border-color: #16a34a !important;
-            background: linear-gradient(180deg, #f0fdf4 0%, #dcfce7 100%) !important;
-            padding: 8px 9px !important;
-        }
-        .slot-mismatch-card {
-            border-color: #dc2626 !important;
-            background: linear-gradient(180deg, #fef2f2 0%, #fee2e2 100%) !important;
-            box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.32) !important;
-        }
-        .slot-mismatch-badge {
-            background-color: #dc2626 !important;
-            color: #ffffff !important;
-        }
-        .slot-attached-card .slot-title {
-            font-size: 11px !important;
-            line-height: 1.2 !important;
-        }
-        .slot-attached-card .slot-meta {
-            font-size: 9.5px !important;
-            line-height: 1.25 !important;
-        }
-        .slot-attached-badge {
-            background-color: #15803d !important;
-            color: #ffffff !important;
-            font-size: 8.5px !important;
-            padding: 1px 5px !important;
-        }
-        .slot-zone-badge {
-            font-size: 8.5px !important;
-            padding: 1px 5px !important;
-        }
-        .slot-replace-btn {
-            background-color: #15803d !important;
-            color: #ffffff !important;
-            border: 1px solid #166534 !important;
-            opacity: 1 !important;
-            font-size: 9.5px !important;
-            padding: 3px 6px !important;
-        }
-        .slot-clear-btn {
-            font-size: 9.5px !important;
-            padding: 3px 6px !important;
-            background-color: #fef2f2 !important;
-            color: #b91c1c !important;
-            border: 1px solid #fca5a5 !important;
-            font-weight: 700 !important;
-        }
-        .slot-clear-btn:hover {
-            background-color: #dc2626 !important;
-            color: #ffffff !important;
-            border-color: #991b1b !important;
-        }
+        .od-client-btn:hover { background-color: #dc2626; color: #ffffff; }
+        .slot-attached-card { border-color: #16a34a !important; background: linear-gradient(180deg, #f0fdf4 0%, #dcfce7 100%) !important; padding: 8px 9px !important; }
+        .slot-mismatch-card { border-color: #dc2626 !important; background: linear-gradient(180deg, #fef2f2 0%, #fee2e2 100%) !important; box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.32) !important; }
+        .slot-mismatch-badge { background-color: #dc2626 !important; color: #ffffff !important; }
+        .slot-attached-card .slot-title { font-size: 11px !important; line-height: 1.2 !important; }
+        .slot-attached-card .slot-meta { font-size: 9.5px !important; line-height: 1.25 !important; }
+        .slot-attached-badge { background-color: #15803d !important; color: #ffffff !important; font-size: 8.5px !important; padding: 1px 5px !important; }
+        .slot-zone-badge { font-size: 8.5px !important; padding: 1px 5px !important; }
+        .slot-replace-btn { background-color: #15803d !important; color: #ffffff !important; border: 1px solid #166534 !important; opacity: 1 !important; font-size: 9.5px !important; padding: 3px 6px !important; }
+        .slot-clear-btn { font-size: 9.5px !important; padding: 3px 6px !important; background-color: #fef2f2 !important; color: #b91c1c !important; border: 1px solid #fca5a5 !important; font-weight: 700 !important; }
+        .slot-clear-btn:hover { background-color: #dc2626 !important; color: #ffffff !important; border-color: #991b1b !important; }
         @keyframes highRiskAlertRing {
             0% { transform: scale(0.95); opacity: 0.95; }
             75% { transform: scale(3.2); opacity: 0; }
@@ -425,41 +354,15 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             0%, 100% { transform: scale(1); filter: drop-shadow(0 0 4px rgba(234, 88, 12, 0.85)); }
             50% { transform: scale(1.22); filter: drop-shadow(0 0 11px rgba(249, 115, 22, 1)); }
         }
-        .high-risk-alert-ring {
-            transform-box: fill-box;
-            transform-origin: center;
-            animation: highRiskAlertRing 1.3s ease-out infinite;
-        }
-        .high-risk-dot-pulse {
-            transform-box: fill-box;
-            transform-origin: center;
-            animation: highRiskDotPulse 1.15s ease-in-out infinite;
-        }
-        .high-risk-card-pulse {
-            border-color: #ea580c !important;
-            background-color: #fff7ed !important;
-            animation: veryHighCardGlow 1.5s ease-in-out infinite;
-        }
+        .high-risk-alert-ring { transform-box: fill-box; transform-origin: center; animation: highRiskAlertRing 1.3s ease-out infinite; }
+        .high-risk-dot-pulse { transform-box: fill-box; transform-origin: center; animation: highRiskDotPulse 1.15s ease-in-out infinite; }
+        .high-risk-card-pulse { border-color: #ea580c !important; background-color: #fff7ed !important; animation: veryHighCardGlow 1.5s ease-in-out infinite; }
 
-    
-        /* Original SRSO Rust/Bronze & Olive Gold palette + clean Projector Mode */
-        .srso-gradient {
-            background: linear-gradient(135deg, #6e3303 0%, #a85006 55%, #c9640b 100%) !important;
-        }
-        .srso-gold-border {
-            border-bottom: 4px solid #b5b31a !important;
-        }
-        .srso-primary-btn {
-            background-color: #b85a08 !important;
-            color: #ffffff !important;
-        }
-        .srso-primary-btn:hover {
-            background-color: #8f4404 !important;
-        }
-        .nav-btn-active {
-            background-color: #b5b31a !important;
-            color: #241d04 !important;
-        }
+        .srso-gradient { background: linear-gradient(135deg, #6e3303 0%, #a85006 55%, #c9640b 100%) !important; }
+        .srso-gold-border { border-bottom: 4px solid #b5b31a !important; }
+        .srso-primary-btn { background-color: #b85a08 !important; color: #ffffff !important; }
+        .srso-primary-btn:hover { background-color: #8f4404 !important; }
+        .nav-btn-active { background-color: #b5b31a !important; color: #241d04 !important; }
         .header-od-pill {
             background: rgba(127, 29, 29, 0.35);
             border: 1px solid rgba(254, 215, 170, 0.7);
@@ -470,134 +373,48 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             font-weight: 800;
             letter-spacing: 0.02em;
         }
-        /* Clean, high-contrast colors for the two HO report upload buttons */
-        .ho-btn-consolidated {
-            background-color: #7c3a04;
-            color: #fffaf2;
-            border: 1px solid #d98a3c;
-        }
-        .ho-btn-consolidated:hover {
-            background-color: #5c2a02;
-        }
-        .ho-btn-yearly {
-            background-color: #6b6c0a;
-            color: #fefce8;
-            border: 1px solid #d8d638;
-        }
-        .ho-btn-yearly:hover {
-            background-color: #525307;
-        }
-        body.presentation-mode {
-            background-color: #140e09 !important;
-            color: #fffaf2 !important;
-        }
-        body.presentation-mode .no-print-pres {
-            display: none !important;
-        }
-        body.presentation-mode main {
-            max-width: 100% !important;
-            padding: 18px 28px !important;
-        }
-        /* Sub-tabs navigation bar & buttons in Presentation Mode */
-        body.presentation-mode nav.flex.flex-wrap.items-center.gap-2.bg-white {
-            background-color: #261910 !important;
-            border-color: #9c6632 !important;
-        }
-        body.presentation-mode .sub-tab-btn {
-            color: #f7ebd9 !important;
-            background-color: #3a2618 !important;
-            border: 1px solid #7d5229 !important;
-        }
-        body.presentation-mode .sub-tab-btn:hover {
-            background-color: #523622 !important;
-            color: #fef08a !important;
-        }
-        body.presentation-mode .sub-tab-btn.srso-primary-btn {
-            background-color: #b5b31a !important;
-            color: #241d04 !important;
-            border: 1px solid #f7f579 !important;
-            font-weight: 800 !important;
-        }
-        /* Keep KPI cards crisp with their own executive gradients & high-contrast ink */
-        body.presentation-mode #panel-overview > section:first-child > div {
-            border-width: 2px !important;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35) !important;
-        }
+        .ho-btn-consolidated { background-color: #7c3a04; color: #fffaf2; border: 1px solid #d98a3c; }
+        .ho-btn-consolidated:hover { background-color: #5c2a02; }
+        .ho-btn-yearly { background-color: #6b6c0a; color: #fefce8; border: 1px solid #d8d638; }
+        .ho-btn-yearly:hover { background-color: #525307; }
+        body.presentation-mode { background-color: #140e09 !important; color: #fffaf2 !important; }
+        body.presentation-mode .no-print-pres { display: none !important; }
+        body.presentation-mode main { max-width: 100% !important; padding: 18px 28px !important; }
+        body.presentation-mode nav.flex.flex-wrap.items-center.gap-2.bg-white { background-color: #261910 !important; border-color: #9c6632 !important; }
+        body.presentation-mode .sub-tab-btn { color: #f7ebd9 !important; background-color: #3a2618 !important; border: 1px solid #7d5229 !important; }
+        body.presentation-mode .sub-tab-btn:hover { background-color: #523622 !important; color: #fef08a !important; }
+        body.presentation-mode .sub-tab-btn.srso-primary-btn { background-color: #b5b31a !important; color: #241d04 !important; border: 1px solid #f7f579 !important; font-weight: 800 !important; }
+        body.presentation-mode #panel-overview > section:first-child > div { border-width: 2px !important; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35) !important; }
         body.presentation-mode #panel-overview > section:first-child > div:nth-child(1),
-        body.presentation-mode #panel-overview > section:first-child > div:nth-child(1) * {
-            color: #241d04 !important;
-        }
+        body.presentation-mode #panel-overview > section:first-child > div:nth-child(1) * { color: #241d04 !important; }
         body.presentation-mode #panel-overview > section:first-child > div:nth-child(2),
-        body.presentation-mode #panel-overview > section:first-child > div:nth-child(2) * {
-            color: #3b1f02 !important;
-        }
+        body.presentation-mode #panel-overview > section:first-child > div:nth-child(2) * { color: #3b1f02 !important; }
         body.presentation-mode #panel-overview > section:first-child > div:nth-child(3),
-        body.presentation-mode #panel-overview > section:first-child > div:nth-child(3) * {
-            color: #ffffff !important;
-        }
-        body.presentation-mode #panel-overview > section:first-child > div:nth-child(3) #kpiRecPct {
-            color: #fef08a !important;
-        }
+        body.presentation-mode #panel-overview > section:first-child > div:nth-child(3) * { color: #ffffff !important; }
+        body.presentation-mode #panel-overview > section:first-child > div:nth-child(3) #kpiRecPct { color: #fef08a !important; }
         body.presentation-mode #panel-overview > section:first-child > div:nth-child(4),
-        body.presentation-mode #panel-overview > section:first-child > div:nth-child(4) * {
-            color: #ffffff !important;
-        }
+        body.presentation-mode #panel-overview > section:first-child > div:nth-child(4) * { color: #ffffff !important; }
         body.presentation-mode #panel-overview > section:first-child > div:nth-child(4) #kpiOverduePct,
-        body.presentation-mode #panel-overview > section:first-child > div:nth-child(4) .text-\[\#f3f268\] {
-            color: #fef08a !important;
-        }
-        /* General cards/sections/details */
+        body.presentation-mode #panel-overview > section:first-child > div:nth-child(4) .text-\[\#f3f268\] { color: #fef08a !important; }
         body.presentation-mode .bg-white,
         body.presentation-mode section:not(#panel-overview > section:first-child),
         body.presentation-mode details,
         body.presentation-mode .rounded-2xl.border.bg-white,
         body.presentation-mode .rounded-2xl.bg-\[\#fcf9f5\],
-        body.presentation-mode .rounded-xl.bg-white {
-            background-color: #24180f !important;
-            border-color: #8c5a2b !important;
-            color: #fffaf2 !important;
-        }
-        body.presentation-mode canvas {
-            background-color: #fffdf8 !important;
-            border-radius: 12px;
-            border: 1px solid #d9b88c;
-            padding: 6px;
-        }
+        body.presentation-mode .rounded-xl.bg-white { background-color: #24180f !important; border-color: #8c5a2b !important; color: #fffaf2 !important; }
+        body.presentation-mode canvas { background-color: #fffdf8 !important; border-radius: 12px; border: 1px solid #d9b88c; padding: 6px; }
         body.presentation-mode .rounded-2xl.border.bg-white:has(canvas),
-        body.presentation-mode section:has(canvas) {
-            background-color: #2b1d12 !important;
-            border-color: #b58950 !important;
-        }
-        body.presentation-mode th {
-            background-color: #3b2617 !important;
-            color: #fef08a !important;
-            border-color: #8c5a2b !important;
-        }
-        body.presentation-mode td {
-            border-color: #543721 !important;
-            color: #fffaf2 !important;
-        }
+        body.presentation-mode section:has(canvas) { background-color: #2b1d12 !important; border-color: #b58950 !important; }
+        body.presentation-mode th { background-color: #3b2617 !important; color: #fef08a !important; border-color: #8c5a2b !important; }
+        body.presentation-mode td { border-color: #543721 !important; color: #fffaf2 !important; }
         body.presentation-mode .text-\[\#2b2118\],
         body.presentation-mode .text-\[\#4a321c\],
         body.presentation-mode .text-\[\#6e5d4f\],
         body.presentation-mode .text-\[\#5c4b3c\],
-        body.presentation-mode h1,
-        body.presentation-mode h2,
-        body.presentation-mode h3,
-        body.presentation-mode h4 {
-            color: #fffaf2 !important;
-        }
-        body.presentation-mode .bg-\[\#fff3e4\] {
-            background-color: #4a2c10 !important;
-            color: #fef08a !important;
-        }
-        body.presentation-mode .kpi-value-big {
-            font-size: 1.75rem !important;
-        }
-        body.presentation-mode .pres-exit-bar {
-            display: flex;
-        }
-
+        body.presentation-mode h1, body.presentation-mode h2, body.presentation-mode h3, body.presentation-mode h4 { color: #fffaf2 !important; }
+        body.presentation-mode .bg-\[\#fff3e4\] { background-color: #4a2c10 !important; color: #fef08a !important; }
+        body.presentation-mode .kpi-value-big { font-size: 1.75rem !important; }
+        body.presentation-mode .pres-exit-bar { display: flex; }
 
         @keyframes branchNodeFloat {
             0%, 100% { transform: translateY(0px) scale(1); }
@@ -607,28 +424,11 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             0% { transform: scale(0.8); opacity: 0.9; }
             100% { transform: scale(2.8); opacity: 0; }
         }
-        .branch-map-node {
-            cursor: pointer;
-            transform-box: fill-box;
-            transform-origin: center;
-            transition: filter 0.18s ease;
-        }
-        .branch-map-node:hover {
-            filter: drop-shadow(0 3px 8px rgba(43, 33, 24, 0.45));
-        }
-        .branch-node-anim {
-            transform-box: fill-box;
-            transform-origin: center;
-            animation: branchNodeFloat 2.1s ease-in-out infinite;
-        }
-        .branch-ping-ring {
-            transform-box: fill-box;
-            transform-origin: center;
-            animation: branchPing 1.6s ease-out infinite;
-        }
+        .branch-map-node { cursor: pointer; transform-box: fill-box; transform-origin: center; transition: filter 0.18s ease; }
+        .branch-map-node:hover { filter: drop-shadow(0 3px 8px rgba(43, 33, 24, 0.45)); }
+        .branch-node-anim { transform-box: fill-box; transform-origin: center; animation: branchNodeFloat 2.1s ease-in-out infinite; }
+        .branch-ping-ring { transform-box: fill-box; transform-origin: center; animation: branchPing 1.6s ease-out infinite; }
 
-    
-        /* === GLOBAL CONTRAST & ANTI-WHITE-ON-WHITE GUARD (v33_11) === */
         body.presentation-mode header button,
         body.presentation-mode header .bg-white\/15,
         body.presentation-mode header .bg-white\/25,
@@ -639,11 +439,7 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             border: 1px solid #f3d098 !important;
             opacity: 1 !important;
         }
-        body.presentation-mode header button:hover {
-            background-color: #54351e !important;
-            color: #fef08a !important;
-        }
-        /* Active / light-pill toggle buttons in presentation mode & normal mode */
+        body.presentation-mode header button:hover { background-color: #54351e !important; color: #fef08a !important; }
         #mapMode-district.srso-primary-btn,
         #mapMode-branch.srso-primary-btn,
         body.presentation-mode #mapMode-district.srso-primary-btn,
@@ -658,13 +454,10 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             color: #fffaf2 !important;
             border: 1px solid #9c6632 !important;
         }
-        /* Clear HO Reports & secondary light buttons */
         body.presentation-mode .bg-\[\#f5ede3\],
         body.presentation-mode button.bg-\[\#f5ede3\],
         body.presentation-mode #panel-reconcile button,
-        body.presentation-mode #panel-par button {
-            opacity: 1 !important;
-        }
+        body.presentation-mode #panel-par button { opacity: 1 !important; }
         body.presentation-mode #panel-reconcile button:not(.srso-primary-btn):not(.ho-btn-consolidated):not(.ho-btn-yearly),
         body.presentation-mode #panel-par button:not(.srso-primary-btn) {
             background-color: #3a2414 !important;
@@ -679,81 +472,34 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             color: #1f1803 !important;
             border: 1px solid #fef08a !important;
         }
-        /* Map sidebar cards & emergency pills */
         #mapDistrictList .emergency-badge,
         #mapDistrictList span.bg-red-600 {
             background-color: #991b1b !important;
             color: #ffffff !important;
             border: 1px solid #fecaca !important;
         }
-        body.presentation-mode #mapDistrictList > button {
-            background-color: #2b1a12 !important;
-            border-color: #b85a08 !important;
-            color: #fffaf2 !important;
-        }
-        body.presentation-mode #mapDistrictList > button.very-high-card-pulse {
-            background-color: #450a0a !important;
-            border-color: #ef4444 !important;
-            color: #ffffff !important;
-        }
-        body.presentation-mode #mapDistrictList > button.high-risk-card-pulse {
-            background-color: #431407 !important;
-            border-color: #f97316 !important;
-            color: #ffedd5 !important;
-        }
-        body.presentation-mode #mapDistrictList > button * {
-            color: inherit !important;
-        }
+        body.presentation-mode #mapDistrictList > button { background-color: #2b1a12 !important; border-color: #b85a08 !important; color: #fffaf2 !important; }
+        body.presentation-mode #mapDistrictList > button.very-high-card-pulse { background-color: #450a0a !important; border-color: #ef4444 !important; color: #ffffff !important; }
+        body.presentation-mode #mapDistrictList > button.high-risk-card-pulse { background-color: #431407 !important; border-color: #f97316 !important; color: #ffedd5 !important; }
+        body.presentation-mode #mapDistrictList > button * { color: inherit !important; }
         body.presentation-mode #mapDistrictList .emergency-badge,
         body.presentation-mode #mapDistrictList span.bg-red-600 {
             background-color: #dc2626 !important;
             color: #ffffff !important;
             border: 1px solid #fef08a !important;
         }
-        #refreshDataBtn {
-            background-color: #ffffff !important;
-            color: #2b2118 !important;
-            border: 1px solid #b85a08 !important;
-        }
-        .pres-exit-bar {
-            display: none;
-            position: fixed;
-            bottom: 16px;
-            right: 16px;
-            z-index: 9999;
-        }
-        body.presentation-mode .pres-exit-bar {
-            display: flex;
-        }
-        /* Guard against any white/light button having white text */
+        #refreshDataBtn { background-color: #ffffff !important; color: #2b2118 !important; border: 1px solid #b85a08 !important; }
+        .pres-exit-bar { display: none; position: fixed; bottom: 16px; right: 16px; z-index: 9999; }
+        body.presentation-mode .pres-exit-bar { display: flex; }
         button.bg-white,
         button.bg-\[\#fcf9f5\],
-        button.bg-\[\#faf7f2\] {
-            color: #2b2118 !important;
-        }
+        button.bg-\[\#faf7f2\] { color: #2b2118 !important; }
 
-        /* v3 Fix: Compact table spacing + tabular-nums so % of Dues & badge never clip */
-        #panel-overview .overflow-x-auto {
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-        }
-        #panel-overview table {
-            min-width: 1020px;
-            font-variant-numeric: tabular-nums;
-        }
+        #panel-overview .overflow-x-auto { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        #panel-overview table { min-width: 1020px; font-variant-numeric: tabular-nums; }
         #panel-overview thead th,
-        #panel-overview tbody td {
-            padding-left: 7px !important;
-            padding-right: 7px !important;
-            font-size: 11.5px !important;
-            white-space: nowrap;
-        }
-        #panel-overview .risk-badge {
-            margin-left: 4px !important;
-            padding: 1px 6px !important;
-            font-size: 9.5px !important;
-        }
-
+        #panel-overview tbody td { padding-left: 7px !important; padding-right: 7px !important; font-size: 11.5px !important; white-space: nowrap; }
+        #panel-overview .risk-badge { margin-left: 4px !important; padding: 1px 6px !important; font-size: 9.5px !important; }
     </style>
 </head>
 <body class="min-h-screen flex flex-col">
@@ -786,11 +532,25 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                         Sindh Rural Support Organization — Head Office (All 21 Districts)
                     </h1>
                     <div class="text-[11px] text-[#f3f268] font-semibold flex flex-wrap items-center gap-2">
-                        <span>Prepared by: Amin Abbasi, Assistant Manager | 0336-0868636</span>
+                        <span>
+                            Prepared by: Amin Abbasi, Assistant Manager |
+                            <a id="headerWhatsAppLink"
+                               href="https://wa.me/923360868636?text=Assalam-o-Alaikum%20Amin%20Bhai%2C%20SRSO%20Head%20Office%20dashboard%20ke%20hawale%20se%20rabta%20karna%20tha."
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="wa-phone-link"
+                               title="Click to message Amin Abbasi on WhatsApp"
+                               onclick="event.stopPropagation();">0336-0868636</a>
+                        </span>
                         <span id="pktLiveClock" class="px-2 py-0.5 rounded-full bg-black/30 text-slate-100 text-[10px] font-semibold tracking-tight">PKT (UTC+5): Loading...</span>
                         <span id="headerTotalODClients" class="header-od-pill">Total OD Clients: 0</span>
                     </div>
                 </div>
+            </div>
+
+            <!-- Top-Right Highlight Badge: Enterprise Status -->
+            <div class="flex items-center px-4 py-1.5 sm:px-5 sm:py-2 rounded-2xl border-2 border-[#e3e04b]/80 bg-black/20 shadow-inner ml-auto" style="backdrop-filter: blur(4px);">
+                <span class="text-base sm:text-xl lg:text-2xl font-extrabold tracking-wide text-[#fef08a] drop-shadow whitespace-nowrap" style="letter-spacing: 0.04em;">Enterprise Status</span>
             </div>
 
             <!-- 3 Main Pages -->
@@ -807,11 +567,11 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 <button onclick="exportCSV()" class="srso-btn-gold px-3 py-2 rounded-xl text-xs font-bold transition shadow">
                     Export CSV
                 </button>
-                <button onclick="exportBackupJSON()" class="bg-white/15 hover:bg-white/25 border border-white/30 px-3 py-2 rounded-xl text-xs font-semibold transition">
+                <button id="btnJsonBackup" onclick="exportBackupJSON()" class="bg-white/15 hover:bg-white/25 border border-white/30 px-3 py-2 rounded-xl text-xs font-semibold transition">
                     Backup JSON
                 </button>
                 <input type="file" id="backupJsonInput" accept=".json,application/json" class="hidden" onchange="importBackupJSON(this)">
-                <button onclick="document.getElementById('backupJsonInput').click()" class="bg-white/15 hover:bg-white/25 border border-white/30 px-3 py-2 rounded-xl text-xs font-semibold transition">
+                <button id="btnJsonRestore" onclick="handleRestoreJsonClick()" class="bg-white/15 hover:bg-white/25 border border-white/30 px-3 py-2 rounded-xl text-xs font-semibold transition">
                     Restore JSON
                 </button>
                 <button onclick="togglePresentationMode()" class="bg-[#e3e04b] hover:bg-[#cfcc36] text-[#241d04] font-extrabold px-3 py-2 rounded-xl text-xs transition shadow">
@@ -906,7 +666,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
 
         <!-- Fiscal Year & District Filter Pills Bar -->
         <section class="flex flex-col gap-3 bg-white rounded-2xl px-4 py-3.5 shadow-sm border border-[#e6d8c5] no-print no-print-pres">
-            <!-- Row 1: Fiscal Years from 2011/12 -->
             <div class="flex flex-col gap-2 pb-2.5 border-b border-[#f0e6d8]">
                 <div class="flex flex-wrap items-center justify-between gap-2">
                     <span class="text-xs font-bold uppercase tracking-wider text-[#6e5d4f]">Fiscal Year (2011/12 – 2026/27):</span>
@@ -914,8 +673,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 </div>
                 <div id="yearFilterPills" class="flex flex-wrap items-center gap-1.5"></div>
             </div>
-
-            <!-- Row 2: District Filter Pills -->
             <div class="flex flex-col gap-2">
                 <div class="flex flex-wrap items-center justify-between gap-2">
                     <span class="text-xs font-bold uppercase tracking-wider text-[#6e5d4f]">Filter by District (Click to view branches below):</span>
@@ -967,7 +724,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 </div>
             </section>
 
-            <!-- Selected District Branch Breakdown Panel (SHOWN IMMEDIATELY ON CLICK + AUTO-SCROLL) -->
             <section id="selectedDistrictBranchesPanel" class="hidden bg-white rounded-2xl p-5 shadow-md border-2 border-[#b85a08]">
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-3 pb-2 border-b border-[#f0e6d8]">
                     <div>
@@ -979,7 +735,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 <div id="selectedDistrictBranchesBody" class="overflow-x-auto"></div>
             </section>
 
-            <!-- District-wise Summary Table -->
             <section class="bg-white rounded-2xl p-5 shadow-sm border border-[#e6d8c5]">
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
                     <div>
@@ -1149,7 +904,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             </section>
         </div>
 
-
         <!-- TAB 5: HO REPORT & RECONCILIATION -->
         <div id="panel-reconcile" class="sub-tab-panel hidden space-y-5">
             <section class="bg-white rounded-2xl p-5 shadow-sm border border-[#e6d8c5]">
@@ -1168,18 +922,13 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                         </button>
                     </div>
                 </div>
-
                 <div id="hoReportStatusBar" class="mt-4 rounded-xl bg-[#fcf9f5] border border-[#e6d8c5] px-4 py-3 text-xs text-[#6e5d4f] flex flex-wrap items-center justify-between gap-2">
                     <div id="hoReportFileLabel">Consolidated HO Report: Not uploaded yet.</div>
                     <span id="hoReconcileOverallBadge" class="px-3 py-1 rounded-full font-bold bg-slate-100 text-slate-700">Pending Comparison</span>
                 </div>
-
-                <!-- Zone Sync Reminder -->
                 <div class="mt-3 rounded-xl bg-[#f7f7d8] border border-[#b5b31a] px-4 py-2.5 text-xs text-[#3a3b04]">
                     <strong>Shared Slot Sync:</strong> Head Office, Zone Sukkur, aur Zone Hyderabad sab ek hi 21-district storage share karte hain. Kisi bhi page par upload kiya gaya PDF baqi pages par automatically sync ho jata hai.
                 </div>
-
-                <!-- Consolidated Reconciliation Table -->
                 <div class="overflow-x-auto mt-4">
                     <table class="w-full text-sm text-left">
                         <thead class="bg-[#faf5ee] text-[#4a321c] text-xs uppercase tracking-wider border-b border-[#e6d8c5]">
@@ -1194,8 +943,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                         <tbody id="reconcileTableBody" class="divide-y divide-[#f2e8dc]"></tbody>
                     </table>
                 </div>
-
-                <!-- Year-wise Reconciliation Table (shows exact year(s) with variance) -->
                 <div class="mt-6 pt-4 border-t border-[#f0e6d8]">
                     <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
                         <div>
@@ -1223,8 +970,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                         </table>
                     </div>
                 </div>
-
-                <!-- Zone-wise Reconciliation Cards -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-5">
                     <div class="rounded-2xl border border-[#e6d8c5] bg-[#fcf9f5] p-4">
                         <div class="text-xs font-bold uppercase text-[#b85a08]">Zone Sukkur (1–11)</div>
@@ -1250,20 +995,14 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                     </div>
                     <span id="yearlyZoneScopeBadge" class="px-3 py-1 rounded-full text-xs font-bold bg-[#fff2e2] text-[#b85a08] border border-[#e8be8e]">Scope: Head Office (1–21)</span>
                 </div>
-
-                <!-- Chart: Disbursement vs Overdue (M PKR) -->
                 <div class="mt-4 rounded-2xl border border-[#e6d8c5] bg-[#fcf9f5] p-4">
                     <h3 class="text-sm font-bold text-[#2b2118]">Annual Disbursement vs Overdue Trend (M PKR)</h3>
                     <div class="relative h-72 mt-2"><canvas id="chartYearlyDisbOD"></canvas></div>
                 </div>
-
-                <!-- Chart: Clients Trend (Disbursed Loans vs OD Clients) -->
                 <div class="mt-4 rounded-2xl border border-[#e6d8c5] bg-[#fcf9f5] p-4">
                     <h3 class="text-sm font-bold text-[#2b2118]">Annual Clients Trend (Disbursed Loans vs OD Clients)</h3>
                     <div class="relative h-64 mt-2"><canvas id="chartYearlyClients"></canvas></div>
                 </div>
-
-                <!-- Year-wise Table -->
                 <div class="overflow-x-auto mt-5">
                     <table class="w-full text-sm text-left">
                         <thead class="bg-[#faf5ee] text-[#4a321c] text-xs uppercase tracking-wider border-b border-[#e6d8c5]">
@@ -1282,8 +1021,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                         <tbody id="yearlyDashboardBody" class="divide-y divide-[#f2e8dc]"></tbody>
                     </table>
                 </div>
-
-                <!-- OD Clients Drilldown Panel (Opens when clicking OD Clients in any year row) -->
                 <div id="yearlyODDrilldownPanel" class="hidden mt-6 rounded-2xl border-2 border-red-500 bg-[#fffafa] p-5 shadow-md">
                     <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-red-200">
                         <div>
@@ -1348,7 +1085,14 @@ th, td { border-bottom: 1px solid #f2e8dc; }
     </main>
 
     <footer class="bg-white border-t border-[#e6d8c5] mt-auto py-3 text-center text-xs text-[#6e5d4f]">
-        Prepared by: <strong class="text-[#b85a08]">Amin Abbasi, Assistant Manager</strong> | 0336-0868636 &bull; Sindh Rural Support Organization (SRSO)
+        Prepared by: <strong class="text-[#b85a08]">Amin Abbasi, Assistant Manager</strong> |
+        <a id="footerWhatsAppLink"
+           href="https://wa.me/923360868636?text=Assalam-o-Alaikum%20Amin%20Bhai%2C%20SRSO%20Head%20Office%20dashboard%20ke%20hawale%20se%20rabta%20karna%20tha."
+           target="_blank"
+           rel="noopener noreferrer"
+           class="font-bold text-[#15803d] underline"
+           title="Click to message Amin Abbasi on WhatsApp">0336-0868636</a>
+        &bull; Sindh Rural Support Organization (SRSO)
     </footer>
 
     <script>
@@ -1357,6 +1101,16 @@ th, td { border-bottom: 1px solid #f2e8dc; }
         }
 
         const STORAGE_KEY = 'srso_ho_21districts_v18';
+        const WA_PHONE = '923360868636';
+
+        function syncWhatsAppLinks(scopeLabel = 'Head Office') {
+            const msg = `Assalam-o-Alaikum Amin Bhai, SRSO ${scopeLabel} dashboard ke hawale se rabta karna tha.`;
+            const url = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(msg)}`;
+            ['headerWhatsAppLink', 'footerWhatsAppLink'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.href = url;
+            });
+        }
 
         const DEFAULT_FISCAL_YEARS = [
             '2011/12', '2012/13', '2013/14', '2014/15', '2015/16',
@@ -1365,7 +1119,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
         ];
 
         const DISTRICT_DEFS = [
-            // ZONE SUKKUR (1–11)
             { num: 1,  id: 'jacobabad',          name: 'Jacobabad',           zone: 'SUK', x: 256, y: 142 },
             { num: 2,  id: 'kashmore',           name: 'Kashmore',            zone: 'SUK', x: 332, y: 120 },
             { num: 3,  id: 'shikarpur',          name: 'Shikarpur',           zone: 'SUK', x: 318, y: 175 },
@@ -1377,8 +1130,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             { num: 9,  id: 'naushahro-feroze',   name: 'Naushahro Feroze',    zone: 'SUK', x: 368, y: 274 },
             { num: 10, id: 'shaheed-benazirabad',name: 'Shaheed Benazirabad', zone: 'SUK', x: 468, y: 316 },
             { num: 11, id: 'dadu',               name: 'Dadu',                zone: 'SUK', x: 228, y: 328 },
-
-            // ZONE HYDERABAD (12–22)
             { num: 12, id: 'sanghar',            name: 'Sanghar',             zone: 'HYD', x: 526, y: 342 },
             { num: 13, id: 'matiari',            name: 'Matiari',             zone: 'HYD', x: 398, y: 366 },
             { num: 14, id: 'jamshoro',           name: 'Jamshoro',            zone: 'HYD', x: 274, y: 408 },
@@ -1401,39 +1152,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
         let hoYearlyReportData = null;
         let activeHOReportMode = 'consolidated';
 
-        
-        const barValueLabelsPlugin = {
-            id: 'barValueLabels',
-            afterDatasetsDatasetsDraw(chart) {}
-        };
-        const valueLabelsPlugin = {
-            id: 'valueLabelsPlugin',
-            afterDatasetsDraw(chart) {
-                if (chart.config.type !== 'bar' || chart.config.options.indexAxis === 'y') return;
-                const { ctx } = chart;
-                ctx.save();
-                ctx.font = '700 9px Inter, sans-serif';
-                chart.data.datasets.forEach((dataset, di) => {
-                    const meta = chart.getDatasetMeta(di);
-                    if (meta.hidden) return;
-                    const isOD = /overdue/i.test(dataset.label || '');
-                    ctx.fillStyle = isOD ? '#b91c1c' : '#4a321c';
-                    meta.data.forEach((bar, i) => {
-                        const val = Number(dataset.data[i] || 0);
-                        if (val <= 0) return;
-                        const label = val >= 1000 ? `${(val / 1000).toFixed(2)}B` : `${val.toFixed(1)}M`;
-                        ctx.save();
-                        ctx.translate(bar.x, bar.y - 4);
-                        ctx.rotate(-Math.PI / 2);
-                        ctx.textAlign = 'left';
-                        ctx.textBaseline = 'middle';
-                        ctx.fillText(label, 0, 0);
-                        ctx.restore();
-                    });
-                });
-                ctx.restore();
-            }
-        };
         const rotatedLabelsPlugin = {
             id: 'rotatedLabelsPlugin',
             afterDatasetsDraw(chart) {
@@ -1465,7 +1183,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             }
         };
         if (window.Chart) {
-            Chart.unregister(valueLabelsPlugin);
             Chart.register(rotatedLabelsPlugin);
         }
 
@@ -1509,7 +1226,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                     if (parsed && Array.isArray(parsed.slots) && parsed.slots.length === 21) {
                         districtSlots = parsed.slots;
                         hoReportData = parsed.hoReport || null;
-                    hoYearlyReportData = parsed.hoYearlyReport || null;
                         hoYearlyReportData = parsed.hoYearlyReport || null;
                         return;
                     }
@@ -1537,29 +1253,170 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             }
         }
 
-        function exportBackupJSON() {
-            const payload = JSON.stringify({ slots: districtSlots, hoReport: hoReportData, hoYearlyReport: hoYearlyReportData }, null, 2);
-            const blob = new Blob([payload], { type: 'application/json' });
-            const a = document.createElement('a');
-            a.href = URL.createObjectURL(blob);
-            a.download = `SRSO_Backup_${activeZoneView}.json`;
-            a.click();
+        const ADMIN_USER_SHA256 = '6104217630017067267f7ee502200b9224d29317167049f5a78912bab0377878';
+        const ADMIN_PASS_SHA256 = '66c9c8fa8576bb397e163713c63c620fd4febfe9e15743be0b9998545ff00c38';
+        let sessionAdminPassword = '';
+
+        function isLocalHostEnv() {
+            const h = (window.location.hostname || '').toLowerCase();
+            return !h || h === 'localhost' || h === '127.0.0.1' || h.endsWith('.local');
+        }
+
+        function isAdminUnlocked() {
+            try { return sessionStorage.getItem('srso_json_admin_ok') === '1' && Boolean(sessionAdminPassword); } catch (_) { return false; }
+        }
+
+        async function sha256Hex(text) {
+            const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+            return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+        }
+
+        function applyJsonButtonVisibility() {
+            const show = isLocalHostEnv() || isAdminUnlocked();
+            ['btnJsonBackup', 'btnJsonRestore'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.style.display = show ? '' : 'none';
+            });
+        }
+
+        function promptAdminCredentialsModal(title) {
+            return new Promise((resolve) => {
+                const modal = document.getElementById('adminLoginModal');
+                const titleEl = document.getElementById('adminModalTitle');
+                const form = document.getElementById('adminLoginForm');
+                const userInput = document.getElementById('adminModalUser');
+                const passInput = document.getElementById('adminModalPass');
+                const cancelBtn = document.getElementById('adminModalCancelBtn');
+                const closeBtn = document.getElementById('adminModalCloseBtn');
+
+                titleEl.textContent = title || 'Admin Login Required';
+                userInput.value = '';
+                passInput.value = '';
+                modal.classList.remove('hidden');
+                setTimeout(() => userInput.focus(), 50);
+
+                function cleanup(result) {
+                    modal.classList.add('hidden');
+                    form.removeEventListener('submit', onSubmit);
+                    cancelBtn.removeEventListener('click', onCancel);
+                    closeBtn.removeEventListener('click', onCancel);
+                    resolve(result);
+                }
+                function onSubmit(e) {
+                    e.preventDefault();
+                    cleanup({ user: userInput.value.trim(), pass: passInput.value });
+                }
+                function onCancel() { cleanup(null); }
+
+                form.addEventListener('submit', onSubmit);
+                cancelBtn.addEventListener('click', onCancel);
+                closeBtn.addEventListener('click', onCancel);
+            });
+        }
+
+        async function ensureJsonAdminLogin(promptTitle = 'Admin Login Required for JSON Backup/Restore') {
+            if (isAdminUnlocked()) return sessionAdminPassword;
+            const creds = await promptAdminCredentialsModal(promptTitle);
+            if (!creds || !creds.user || !creds.pass) return '';
+            const uHash = await sha256Hex(creds.user);
+            const pHash = await sha256Hex(creds.pass);
+            if (uHash !== ADMIN_USER_SHA256 || pHash !== ADMIN_PASS_SHA256) {
+                showToast('Invalid admin username or password.', 'error');
+                return '';
+            }
+            sessionAdminPassword = creds.pass;
+            try { sessionStorage.setItem('srso_json_admin_ok', '1'); } catch (_) {}
+            applyJsonButtonVisibility();
+            showToast('Admin mode unlocked.', 'success');
+            return creds.pass;
+        }
+
+        async function deriveJsonAesKey(password, saltBytes, usage) {
+            const baseKey = await crypto.subtle.importKey(
+                'raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']
+            );
+            return crypto.subtle.deriveKey(
+                { name: 'PBKDF2', salt: saltBytes, iterations: 150000, hash: 'SHA-256' },
+                baseKey,
+                { name: 'AES-GCM', length: 256 },
+                false,
+                [usage]
+            );
+        }
+
+        async function handleRestoreJsonClick() {
+            const pass = await ensureJsonAdminLogin('Unlock Restore JSON');
+            if (!pass) return;
+            document.getElementById('backupJsonInput').click();
+        }
+
+        function uint8ToBase64(bytes) {
+            let binary = '';
+            const chunkSize = 0x8000;
+            for (let i = 0; i < bytes.length; i += chunkSize) {
+                binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunkSize));
+            }
+            return btoa(binary);
+        }
+
+        async function exportBackupJSON() {
+            try {
+                const pass = await ensureJsonAdminLogin('Lock & Download Backup JSON');
+                if (!pass) return;
+                const plain = JSON.stringify({ slots: districtSlots, hoReport: hoReportData, hoYearlyReport: hoYearlyReportData });
+                const salt = crypto.getRandomValues(new Uint8Array(16));
+                const iv = crypto.getRandomValues(new Uint8Array(12));
+                const key = await deriveJsonAesKey(pass, salt, 'encrypt');
+                const cipher = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, new TextEncoder().encode(plain));
+                const payload = JSON.stringify({
+                    srsoLockedBackup: true,
+                    version: 1,
+                    salt: uint8ToBase64(salt),
+                    iv: uint8ToBase64(iv),
+                    data: uint8ToBase64(new Uint8Array(cipher))
+                }, null, 2);
+                const blob = new Blob([payload], { type: 'application/json' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `SRSO_Backup_${activeZoneView}.locked.json`;
+                a.style.display = 'none';
+                document.body.appendChild(a);
+                a.click();
+                setTimeout(() => {
+                    document.body.removeChild(a);
+                    URL.revokeObjectURL(url);
+                }, 150);
+                showToast('Encrypted Backup JSON downloaded.', 'success');
+            } catch (err) {
+                showToast('Backup download failed: ' + (err && err.message ? err.message : err), 'error');
+            }
         }
 
         function importBackupJSON(input) {
             const file = input.files && input.files[0];
             if (!file) return;
             const reader = new FileReader();
-            reader.onload = () => {
+            reader.onload = async () => {
                 try {
-                    const parsed = JSON.parse(reader.result);
+                    const pass = await ensureJsonAdminLogin('Decrypt & Restore JSON Backup');
+                    if (!pass) return;
+                    const rawObj = JSON.parse(reader.result);
+                    let parsed = rawObj;
+                    if (rawObj && rawObj.srsoLockedBackup) {
+                        const salt = Uint8Array.from(atob(rawObj.salt), c => c.charCodeAt(0));
+                        const iv = Uint8Array.from(atob(rawObj.iv), c => c.charCodeAt(0));
+                        const data = Uint8Array.from(atob(rawObj.data), c => c.charCodeAt(0));
+                        const key = await deriveJsonAesKey(pass, salt, 'decrypt');
+                        const dec = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, key, data);
+                        parsed = JSON.parse(new TextDecoder().decode(dec));
+                    }
                     if (!Array.isArray(parsed.slots) || parsed.slots.length !== 21) {
                         throw new Error('Invalid SRSO backup JSON');
                     }
                     districtSlots = parsed.slots;
                     hoReportData = parsed.hoReport || null;
                     hoYearlyReportData = parsed.hoYearlyReport || null;
-                        hoYearlyReportData = parsed.hoYearlyReport || null;
                     saveStorage();
                     renderAll();
                     showToast('Backup JSON restored successfully.', 'success');
@@ -1571,6 +1428,13 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             };
             reader.readAsText(file);
         }
+
+        window.addEventListener('DOMContentLoaded', async () => {
+            applyJsonButtonVisibility();
+            if (!isLocalHostEnv() && new URLSearchParams(window.location.search).get('admin') === '1') {
+                await ensureJsonAdminLogin('Live Admin Unlock');
+            }
+        });
 
         function saveStorage() {
             try {
@@ -1593,7 +1457,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             b.classList.remove('hidden');
         }
 
-        
         function dedupeSlotBranches(slot) {
             if (!slot || !Array.isArray(slot.branches) || slot.branches.length <= 1) return;
             const merged = {};
@@ -1652,7 +1515,8 @@ th, td { border-bottom: 1px solid #f2e8dc; }
         }
 
         function getSlotBranches(slot, year = activeYearFilter) {
-            dedupeSlotBranches(slot); return (slot.branches || []).map(b => getBranchForYear(b, year)).filter(Boolean);
+            dedupeSlotBranches(slot);
+            return (slot.branches || []).map(b => getBranchForYear(b, year)).filter(Boolean);
         }
 
         function summarizeBranches(branches) {
@@ -1699,18 +1563,20 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 SUK: 'Sindh Rural Support Organization — Zone Sukkur (Districts 1–11)',
                 HYD: 'Sindh Rural Support Organization — Zone Hyderabad (Districts 12–21)'
             };
+            const waScopes = {
+                HO: 'Head Office',
+                SUK: 'Zone Sukkur',
+                HYD: 'Zone Hyderabad'
+            };
             document.getElementById('mainHeaderTitle').textContent = titles[zone];
+            syncWhatsAppLinks(waScopes[zone] || 'Head Office');
             document.getElementById('hoZoneComparison').classList.toggle('hidden', zone !== 'HO');
             document.getElementById('uploadPanelTitle').textContent = zone === 'HO'
                 ? 'Daily District PDF Uploads (All 21 Districts)'
                 : zone === 'SUK' ? 'Zone Sukkur PDF Uploads (Districts 1–11)' : 'Zone Hyderabad PDF Uploads (Districts 12–21)';
             renderAll();
-            if (!document.getElementById('panel-yearly').classList.contains('hidden')) {
-                renderYearlyDashboard();
-            }
-            if (!document.getElementById('panel-analytics').classList.contains('hidden')) {
-                renderCharts();
-            }
+            if (!document.getElementById('panel-yearly').classList.contains('hidden')) renderYearlyDashboard();
+            if (!document.getElementById('panel-analytics').classList.contains('hidden')) renderCharts();
         }
 
         function switchSubTab(tab) {
@@ -1732,13 +1598,10 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             renderAll();
         }
 
-        
         function openDistrictBranches(slotId) {
             const slot = districtSlots.find(s => s.id === slotId || String(s.num) === String(slotId));
             if (!slot) return;
-            if (activeZoneView !== 'HO' && slot.zone !== activeZoneView) {
-                switchZoneView('HO');
-            }
+            if (activeZoneView !== 'HO' && slot.zone !== activeZoneView) switchZoneView('HO');
             switchSubTab('overview');
             activeDistrictFilter = slot.id;
             renderAll();
@@ -1750,7 +1613,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
         }
 
         function setDistrictFilter(id, scroll = false) {
-            // Support clicking by district number (e.g., 1983 -> fallback or exact num match)
             if (typeof id === 'number' || /^\d+$/.test(String(id))) {
                 const numVal = Number(id);
                 const found = districtSlots.find(s => s.num === numVal);
@@ -1871,21 +1733,9 @@ th, td { border-bottom: 1px solid #f2e8dc; }
         }
 
         async function handleBulkFileInput(input) {
-            try {
-                await handleBulkFiles(input && input.files);
-            } finally {
-                if (input) input.value = '';
-            }
+            try { await handleBulkFiles(input && input.files); } finally { if (input) input.value = ''; }
         }
 
-        // EXACT 17-COLUMN SRSO "Year-Wise Disbursement, Recovery and Overdues" PARSER
-        // Columns per year row (18 numeric tokens after YYYY/YY):
-        // [0] Disb Loans      | [1] Disb PA       | [2] Disb SC
-        // [3] Due PA          | [4] Due SC        | [5] Due PEN
-        // [6] Recovery PA     | [7] Recovery SC   | [8] Recovery PEN
-        // [9] OD Loans        | [10] OD PA        | [11] OD SC        | [12] OD %
-        // [13] NYD PA         | [14] NYD SC
-        // [15] Excess Rec     | [16] Balance PA   | [17] Active Loans
         function parseSRSOLinesPA(lines, districtName, zone) {
             const branchMap = {};
             let currentBranch = null;
@@ -1915,17 +1765,12 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 if (clean.length < 2) return null;
                 const key = normalizeBranchKey(clean);
                 if (!key) return null;
-                if (branchKeyLookup[key]) {
-                    return branchKeyLookup[key];
-                }
+                if (branchKeyLookup[key]) return branchKeyLookup[key];
                 branchKeyLookup[key] = clean;
                 if (!branchMap[clean]) {
                     branchMap[clean] = {
-                        district: districtName,
-                        zone: zone,
-                        branch: clean,
-                        years: [],
-                        yearBreakdown: {},
+                        district: districtName, zone: zone, branch: clean,
+                        years: [], yearBreakdown: {},
                         loans: 0, disbPA: 0, duesPA: 0, recoveryPA: 0,
                         overduePA: 0, notYetDuePA: 0, overdueClients: 0,
                         balancePA: 0, activeLoans: 0
@@ -1937,8 +1782,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             lines.forEach(rawLine => {
                 const line = rawLine.trim();
                 if (!line) return;
-
-                // 1. Detect Field Unit / Branch header (handles both standalone and inline headers)
                 const fuMatch = line.match(fieldUnitRe);
                 const fuCode = line.match(fuCodePattern);
                 if (fuMatch && !/^20\d{2}[\-\/]\d{2,4}\s+[\d,]/.test(line)) {
@@ -1948,77 +1791,47 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                     const b = ensureBranch(fuCode[1]);
                     if (b) currentBranch = b;
                 }
-
-                // 2. Skip Total / Grand Total / Header / Footer rows (keep currentBranch across page breaks)
-                if (/^(?:total|grand\s*total|sub\s*total|page\s+\d+|year\b|disbursement\b|srso\b|dec-|prepared\s+by|continued\s+from)/i.test(line)) {
-                    return;
-                }
-
-                // 3. Parse Fiscal Year data row (supports both starts-with-year and inline year segments)
+                if (/^(?:total|grand\s*total|sub\s*total|page\s+\d+|year\b|disbursement\b|srso\b|dec-|prepared\s+by|continued\s+from)/i.test(line)) return;
                 const ym = line.match(yearRowRe);
                 if (!ym) return;
                 if (!currentBranch) currentBranch = ensureBranch(districtName + ' - Main Unit');
                 if (!currentBranch) return;
-
                 const fy = normalizeYear(ym[1]);
                 const afterYear = line.slice(ym.index + ym[0].length);
                 const matches = afterYear.match(numRe);
                 if (!matches || matches.length < 4) return;
-
                 const nums = matches.map(m => Number(m.replace(/,/g, ''))).filter(n => !isNaN(n));
-
-                // Exact index mapping for 17-column SRSO PDF, with safe fallback for compact tables
-                const loans          = Math.round(nums[0]  || 0);
-                const disbPA         = Math.round(nums[1]  || 0);
-                const duesPA         = nums.length >= 4  ? Math.round(nums[3]  || 0) : Math.round(nums[2] || 0);
-                const recoveryPA     = nums.length >= 7  ? Math.round(nums[6]  || 0) : 0;
-                const overdueClients = nums.length >= 10 ? Math.round(nums[9]  || 0) : 0;
-                const overduePA      = nums.length >= 11 ? Math.round(nums[10] || 0) : (nums.length >= 5 ? Math.round(nums[4] || 0) : 0);
-                const notYetDuePA    = nums.length >= 14 ? Math.round(nums[13] || 0) : 0;
-                const balancePA      = nums.length >= 17 ? Math.round(nums[16] || 0) : (overduePA + notYetDuePA);
-                const activeLoans    = nums.length >= 18 ? Math.round(nums[17] || 0) : overdueClients;
+                const loans = Math.round(nums[0] || 0);
+                const disbPA = Math.round(nums[1] || 0);
+                const duesPA = nums.length >= 4 ? Math.round(nums[3] || 0) : Math.round(nums[2] || 0);
+                const recoveryPA = nums.length >= 7 ? Math.round(nums[6] || 0) : 0;
+                const overdueClients = nums.length >= 10 ? Math.round(nums[9] || 0) : 0;
+                const overduePA = nums.length >= 11 ? Math.round(nums[10] || 0) : (nums.length >= 5 ? Math.round(nums[4] || 0) : 0);
+                const notYetDuePA = nums.length >= 14 ? Math.round(nums[13] || 0) : 0;
+                const balancePA = nums.length >= 17 ? Math.round(nums[16] || 0) : (overduePA + notYetDuePA);
+                const activeLoans = nums.length >= 18 ? Math.round(nums[17] || 0) : overdueClients;
 
                 const rec = branchMap[currentBranch];
                 if (!rec.years.includes(fy)) rec.years.push(fy);
-
                 if (!rec.yearBreakdown[fy]) {
-                    rec.yearBreakdown[fy] = {
-                        loans: 0, disbPA: 0, duesPA: 0, recoveryPA: 0,
-                        overduePA: 0, notYetDuePA: 0, overdueClients: 0,
-                        balancePA: 0, activeLoans: 0
-                    };
+                    rec.yearBreakdown[fy] = { loans: 0, disbPA: 0, duesPA: 0, recoveryPA: 0, overduePA: 0, notYetDuePA: 0, overdueClients: 0, balancePA: 0, activeLoans: 0 };
                 }
                 const yb = rec.yearBreakdown[fy];
-                yb.loans          += loans;
-                yb.disbPA         += disbPA;
-                yb.duesPA         += duesPA;
-                yb.recoveryPA     += recoveryPA;
-                yb.overduePA      += overduePA;
-                yb.notYetDuePA    += notYetDuePA;
-                yb.overdueClients += overdueClients;
-                yb.balancePA      += balancePA;
-                yb.activeLoans    += activeLoans;
+                yb.loans += loans; yb.disbPA += disbPA; yb.duesPA += duesPA; yb.recoveryPA += recoveryPA;
+                yb.overduePA += overduePA; yb.notYetDuePA += notYetDuePA; yb.overdueClients += overdueClients;
+                yb.balancePA += balancePA; yb.activeLoans += activeLoans;
 
-                // Add to branch cumulative totals
-                rec.loans          += loans;
-                rec.disbPA         += disbPA;
-                rec.duesPA         += duesPA;
-                rec.recoveryPA     += recoveryPA;
-                rec.overduePA      += overduePA;
-                rec.notYetDuePA    += notYetDuePA;
-                rec.overdueClients += overdueClients;
-                rec.balancePA      += balancePA;
-                rec.activeLoans    += activeLoans;
+                rec.loans += loans; rec.disbPA += disbPA; rec.duesPA += duesPA; rec.recoveryPA += recoveryPA;
+                rec.overduePA += overduePA; rec.notYetDuePA += notYetDuePA; rec.overdueClients += overdueClients;
+                rec.balancePA += balancePA; rec.activeLoans += activeLoans;
             });
 
             return Object.values(branchMap).filter(b => b.disbPA > 0 || b.duesPA > 0 || b.loans > 0);
         }
 
         function detectExpectedBranchCount(lines, parsedCount) {
-            // Only count UNIQUE normalized branch/FU names across all pages
-            // so multi-page continuation of the same branch is never double-counted.
             const fuNames = new Set();
-            const fuRe = /(?:Field\s*Unit|Branch\s*Name?|Branch|F\.\s*U\.|Unit\s*Name?)\s*[:\-\.]?\s*([A-Za-z0-9_\-\s\/\(\)]+?)(?=\s+(?:20\d{2}[\-\/]\d{2,4}|Total|Loans|Disb|Grand|Sub|$)|$)/i;
+            const fuRe = /(?:Field\s*Unit|Branch\s*Name?|Branch|F\.\s*U\.|Unit\s*Name?)\s*[:\-\.]?\s*([A-Za-z0-9_\-\s\/\(\)]+?)(?=\s+(?:20\d{2}[\-\/]|Total|Loans|Disb|Grand|Sub|$)|$)/i;
             const fuCodeRe = /\b([A-Z][A-Z0-9\s\-]{2,35}(?:-FU(?:-[A-Z0-9]+)?|\s*-\s*FU\b|\s+FU\b))/i;
             (lines || []).forEach(raw => {
                 const line = String(raw || '').trim();
@@ -2027,11 +1840,8 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 const m2 = line.match(fuCodeRe);
                 let name = (m1 && m1[1]) || (m2 && m2[1]) || '';
                 name = name.replace(/\s*(?:\(cont\.?\)|-\s*cont\.?|continued)$/i, '').replace(/\s+/g, ' ').trim().toUpperCase();
-                if (name && name.length >= 2) {
-                    fuNames.add(name);
-                }
+                if (name && name.length >= 2) fuNames.add(name);
             });
-            // Only flag a mismatch if an explicit "Total Branches / Field Units: N" summary line disagrees
             let explicitTotal = 0;
             (lines || []).forEach(raw => {
                 const m = String(raw || '').match(/(?:total\s+(?:branches|field\s*units|units|fu)|no\.\s*of\s+(?:branches|units))\s*[:\-]?\s*(\d+)/i);
@@ -2042,22 +1852,15 @@ th, td { border-bottom: 1px solid #f2e8dc; }
         }
 
         function clearAllSlots() {
-            const scopeMsg = activeZoneView === 'HO'
-                ? 'all 21 district PDFs and Head Office reports'
-                : `all ${activeZoneView} zone district PDFs`;
-            const ok = window.confirm(`Are you sure you want to clear ${scopeMsg}? This action cannot be undone.`);
-            if (!ok) return;
+            const scopeMsg = activeZoneView === 'HO' ? 'all 21 district PDFs and Head Office reports' : `all ${activeZoneView} zone district PDFs`;
+            if (!window.confirm(`Are you sure you want to clear ${scopeMsg}? This action cannot be undone.`)) return;
             const visibleIds = new Set(getVisibleSlots().map(s => s.id));
             districtSlots.forEach(s => {
                 if (activeZoneView === 'HO' || visibleIds.has(s.id)) {
-                    s.status = 'empty';
-                    s.fileName = '';
-                    s.branches = [];
-                    s.expectedBranches = 0;
+                    s.status = 'empty'; s.fileName = ''; s.branches = []; s.expectedBranches = 0;
                 }
             });
-            hoReportData = null;
-            hoYearlyReportData = null;
+            hoReportData = null; hoYearlyReportData = null;
             saveStorage();
             pendingHardRefreshAfterClear = (activeZoneView === 'HO');
             renderAll();
@@ -2068,11 +1871,8 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             const slot = districtSlots.find(s => s.id === slotId);
             if (!slot) return;
             const fileInfo = slot.fileName ? ` ("${slot.fileName}")` : '';
-            const ok = window.confirm(`Are you sure you want to clear ${slot.name}${fileInfo}? This action cannot be undone.`);
-            if (!ok) return;
-            slot.status = 'empty';
-            slot.fileName = '';
-            slot.branches = [];
+            if (!window.confirm(`Are you sure you want to clear ${slot.name}${fileInfo}? This action cannot be undone.`)) return;
+            slot.status = 'empty'; slot.fileName = ''; slot.branches = [];
             saveStorage();
             renderAll();
             showToast(`Cleared ${slot.name}.`, 'success');
@@ -2083,7 +1883,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             const loaded = slots.filter(s => s.branches.length > 0).length;
             document.getElementById('uploadProgressPill').textContent = `${loaded} / ${slots.length} Loaded`;
 
-            // HO zone cards
             const sukSlots = districtSlots.filter(s => s.zone === 'SUK');
             const hydSlots = districtSlots.filter(s => s.zone === 'HYD');
             const sukSum = summarizeBranches(sukSlots.flatMap(s => getSlotBranches(s)));
@@ -2093,7 +1892,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             document.getElementById('hoHydMeta').textContent = `${hydSlots.filter(s => s.branches.length > 0).length} / 10 Districts Loaded`;
             document.getElementById('hoHydPct').textContent = fmtPct(hydSum.pct);
 
-            // Upload cards
             document.getElementById('districtSlotsGrid').innerHTML = slots.map(s => {
                 const has = s.branches.length > 0;
                 const expectedBr = Number(s.expectedBranches || s.branches.length || 0);
@@ -2125,7 +1923,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 </div>`;
             }).join('');
 
-            // Fiscal year pills (2011/12 – 2026/27)
             const allYears = ['ALL', ...DEFAULT_FISCAL_YEARS];
             document.getElementById('yearFilterPills').innerHTML = allYears.map(y => {
                 const act = activeYearFilter === y;
@@ -2134,7 +1931,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             }).join('');
             document.getElementById('activeYearSummary').textContent = activeYearFilter === 'ALL' ? 'Year: All Years (2011–2026)' : `Year: ${activeYearFilter}`;
 
-            // District filter pills
             let pillsHtml = `<button onclick="setDistrictFilter('ALL', false)" class="px-3 py-1 rounded-xl text-xs font-bold ${activeDistrictFilter === 'ALL' ? 'srso-primary-btn' : 'bg-[#f5ede3] text-[#4a321c]'}">All (${slots.length})</button>`;
             slots.forEach(s => {
                 const cnt = getSlotBranches(s).length;
@@ -2143,7 +1939,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             });
             document.getElementById('districtFilterPills').innerHTML = pillsHtml;
 
-            // Active branches for KPIs
             const targetSlots = activeDistrictFilter === 'ALL' ? slots : slots.filter(s => s.id === activeDistrictFilter);
             const activeBranches = targetSlots.flatMap(s => getSlotBranches(s));
             const kpi = summarizeBranches(activeBranches);
@@ -2170,7 +1965,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 hdrOD.textContent = `Total OD Clients: ${fmt(allScopeSum.overdueClients)}`;
             }
 
-            // Selected district branch panel
             const selPanel = document.getElementById('selectedDistrictBranchesPanel');
             if (activeDistrictFilter !== 'ALL' && targetSlots[0]) {
                 const s = targetSlots[0];
@@ -2192,7 +1986,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 selPanel.classList.add('hidden');
             }
 
-            // District summary table
             document.getElementById('loadedCountLabel').textContent = `${loaded} of ${slots.length} Districts Reported`;
             document.getElementById('districtSummaryBody').innerHTML = slots.map(s => {
                 const brs = getSlotBranches(s);
@@ -2252,10 +2045,7 @@ th, td { border-bottom: 1px solid #f2e8dc; }
         }
 
         function renderCharts() {
-            if (typeof Chart === 'undefined') {
-                setTimeout(renderCharts, 300);
-                return;
-            }
+            if (typeof Chart === 'undefined') { setTimeout(renderCharts, 300); return; }
             const slots = getVisibleSlots();
             const loaded = slots.filter(s => getSlotBranches(s).length > 0);
             const labels = loaded.map(s => s.name);
@@ -2277,7 +2067,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 options: getChartThemeOptions()
             });
 
-            // Zone Comparison Chart (Sukkur vs Hyderabad)
             const sukAll = summarizeBranches(districtSlots.filter(s => s.zone === 'SUK').flatMap(s => getSlotBranches(s)));
             const hydAll = summarizeBranches(districtSlots.filter(s => s.zone === 'HYD').flatMap(s => getSlotBranches(s)));
             if (chartZoneComp) chartZoneComp.destroy();
@@ -2294,14 +2083,10 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 options: getChartThemeOptions()
             });
 
-            // 4-Tier Risk Distribution Chart
             let rNorm = 0, rMod = 0, rHigh = 0, rVHigh = 0;
             loaded.forEach(s => {
                 const p = summarizeBranches(getSlotBranches(s)).pct;
-                if (p <= 3) rNorm++;
-                else if (p <= 5) rMod++;
-                else if (p <= 10) rHigh++;
-                else rVHigh++;
+                if (p <= 3) rNorm++; else if (p <= 5) rMod++; else if (p <= 10) rHigh++; else rVHigh++;
             });
             if (chartRiskDist) chartRiskDist.destroy();
             chartRiskDist = new Chart(document.getElementById('chartRiskDist').getContext('2d'), {
@@ -2313,22 +2098,11 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 options: getChartThemeOptions()
             });
 
-            // Top High-Risk Districts Horizontal Bar
-            const ranked = loaded.map(s => ({
-                name: s.name,
-                pct: Number(summarizeBranches(getSlotBranches(s)).pct.toFixed(2))
-            })).sort((a, b) => b.pct - a.pct).slice(0, 10);
+            const ranked = loaded.map(s => ({ name: s.name, pct: Number(summarizeBranches(getSlotBranches(s)).pct.toFixed(2)) })).sort((a, b) => b.pct - a.pct).slice(0, 10);
             if (chartTopRisk) chartTopRisk.destroy();
             chartTopRisk = new Chart(document.getElementById('chartTopRisk').getContext('2d'), {
                 type: 'bar',
-                data: {
-                    labels: ranked.map(r => r.name),
-                    datasets: [{
-                        label: 'Overdue % of Dues',
-                        data: ranked.map(r => r.pct),
-                        backgroundColor: ranked.map(r => getHexColor(r.pct, true))
-                    }]
-                },
+                data: { labels: ranked.map(r => r.name), datasets: [{ label: 'Overdue % of Dues', data: ranked.map(r => r.pct), backgroundColor: ranked.map(r => getHexColor(r.pct, true)) }] },
                 options: getChartThemeOptions({ indexAxis: 'y' })
             });
 
@@ -2340,49 +2114,21 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 options: getChartThemeOptions()
             });
 
-            // Boss Executive Bubble Chart: Recovery % vs Overdue % (size = Disb M)
             const matrixEl = document.getElementById('chartRiskMatrix');
             if (matrixEl) {
                 if (chartRiskMatrix) chartRiskMatrix.destroy();
                 const points = loaded.map(s => {
                     const sm = summarizeBranches(getSlotBranches(s));
                     const disbM = sm.disbPA / 1e6;
-                    return {
-                        label: s.name,
-                        x: Number(sm.recPct.toFixed(2)),
-                        y: Number(sm.pct.toFixed(2)),
-                        r: Math.max(6, Math.min(28, Math.sqrt(Math.max(1, disbM)) * 0.9)),
-                        color: getHexColor(sm.pct, true)
-                    };
+                    return { label: s.name, x: Number(sm.recPct.toFixed(2)), y: Number(sm.pct.toFixed(2)), r: Math.max(6, Math.min(28, Math.sqrt(Math.max(1, disbM)) * 0.9)), color: getHexColor(sm.pct, true) };
                 });
                 chartRiskMatrix = new Chart(matrixEl.getContext('2d'), {
                     type: 'bubble',
-                    data: {
-                        datasets: [{
-                            label: 'Districts (Size = Disb M PKR)',
-                            data: points,
-                            backgroundColor: points.map(p => p.color + 'cc'),
-                            borderColor: points.map(p => p.color),
-                            borderWidth: 1.5
-                        }]
-                    },
+                    data: { datasets: [{ label: 'Districts (Size = Disb M PKR)', data: points, backgroundColor: points.map(p => p.color + 'cc'), borderColor: points.map(p => p.color), borderWidth: 1.5 }] },
                     options: {
-                        responsive: true,
-                        maintainAspectRatio: false,
-                        plugins: {
-                            tooltip: {
-                                callbacks: {
-                                    label: ctx => {
-                                        const raw = ctx.raw || {};
-                                        return `${raw.label}: Recovery ${raw.x}% | OD/PAR ${raw.y}%`;
-                                    }
-                                }
-                            }
-                        },
-                        scales: {
-                            x: { title: { display: true, text: 'Recovery % of Dues' } },
-                            y: { title: { display: true, text: 'Overdue / PAR % of Dues' } }
-                        }
+                        responsive: true, maintainAspectRatio: false,
+                        plugins: { tooltip: { callbacks: { label: ctx => `${ctx.raw.label}: Recovery ${ctx.raw.x}% | OD/PAR ${ctx.raw.y}%` } } },
+                        scales: { x: { title: { display: true, text: 'Recovery % of Dues' } }, y: { title: { display: true, text: 'Overdue / PAR % of Dues' } } }
                     }
                 });
             }
@@ -2395,28 +2141,18 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             let formatted = '';
             try {
                 const parts = new Intl.DateTimeFormat('en-GB', {
-                    timeZone: 'Asia/Karachi',
-                    weekday: 'long',
-                    day: '2-digit',
-                    month: 'short',
-                    year: 'numeric',
-                    hour: '2-digit',
-                    minute: '2-digit',
-                    second: '2-digit',
-                    hour12: true
+                    timeZone: 'Asia/Karachi', weekday: 'long', day: '2-digit', month: 'short', year: 'numeric',
+                    hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true
                 }).formatToParts(now);
                 const map = {};
                 parts.forEach(p => { map[p.type] = p.value; });
-                const dayPeriod = (map.dayPeriod || '').toUpperCase();
-                formatted = `${map.weekday}, ${map.day} ${map.month} ${map.year} • ${map.hour}:${map.minute}:${map.second} ${dayPeriod}`;
+                formatted = `${map.weekday}, ${map.day} ${map.month} ${map.year} • ${map.hour}:${map.minute}:${map.second} ${(map.dayPeriod || '').toUpperCase()}`;
             } catch (_) {
                 const pkt = new Date(now.getTime() + 5 * 3600 * 1000);
-                const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-                const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
                 let hh = pkt.getUTCHours();
                 const ampm = hh >= 12 ? 'PM' : 'AM';
                 hh = hh % 12 || 12;
-                formatted = `${days[pkt.getUTCDay()]}, ${String(pkt.getUTCDate()).padStart(2,'0')} ${months[pkt.getUTCMonth()]} ${pkt.getUTCFullYear()} • ${String(hh).padStart(2,'0')}:${String(pkt.getUTCMinutes()).padStart(2,'0')}:${String(pkt.getUTCSeconds()).padStart(2,'0')} ${ampm}`;
+                formatted = `${String(pkt.getUTCDate()).padStart(2,'0')}/${pkt.getUTCMonth()+1}/${pkt.getUTCFullYear()} • ${hh}:${String(pkt.getUTCMinutes()).padStart(2,'0')} ${ampm}`;
             }
             el.textContent = `PKT (UTC+5): ${formatted}`;
         }
@@ -2448,8 +2184,7 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                         const bx = Math.max(40, Math.min(720, s.x + Math.cos(angle) * radius));
                         const by = Math.max(35, Math.min(595, s.y + Math.sin(angle) * radius));
                         const pct = b.duesPA > 0 ? (b.overduePA / b.duesPA) * 100 : 0;
-                        const col = getHexColor(pct, true);
-                        branchNodes.push({ slot: s, branch: b, bx, by, pct, col, idx });
+                        branchNodes.push({ slot: s, branch: b, bx, by, pct, col: getHexColor(pct, true), idx });
                     });
                 });
 
@@ -2460,14 +2195,10 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                     </g>`).join('');
 
                 const branchSvg = branchNodes.map(n => {
-                    const isVeryHigh = n.pct > 10;
-                    const isHigh = n.pct > 5 && n.pct <= 10;
-                    const shouldAnimate = isVeryHigh || isHigh;
+                    const isVeryHigh = n.pct > 10, isHigh = n.pct > 5 && n.pct <= 10, shouldAnimate = isVeryHigh || isHigh;
                     const delay = ((n.idx * 0.23) % 2.1).toFixed(2);
-                    const safeTitle = `${n.branch.branch} (${n.slot.name}) — OD ${fmtPct(n.pct)}`.replace(/"/g, '&quot;');
-                    return `
-                    <g class="branch-map-node" onclick="openDistrictBranches('${n.slot.id}')">
-                        <title>${safeTitle}</title>
+                    return `<g class="branch-map-node" onclick="openDistrictBranches('${n.slot.id}')">
+                        <title>${n.branch.branch} (${n.slot.name}) — OD ${fmtPct(n.pct)}</title>
                         ${shouldAnimate ? `<circle cx="${n.bx}" cy="${n.by}" r="${isVeryHigh ? 10 : 8}" fill="none" stroke="${n.col}" stroke-width="1.8" class="branch-ping-ring" style="animation-delay:${delay}s"/>` : ''}
                         ${isVeryHigh ? `<circle cx="${n.bx}" cy="${n.by}" r="13" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4 3" class="vvip-radar-ring"/>` : ''}
                         <g class="${shouldAnimate ? 'branch-node-anim' : ''}" style="${shouldAnimate ? `animation-delay:${delay}s` : ''}">
@@ -2478,13 +2209,10 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 }).join('');
 
                 nodesLayer.innerHTML = districtBaseSvg + branchSvg;
-
-                if (branchNodes.length === 0) {
-                    listEl.innerHTML = `<div class="p-4 rounded-xl border border-dashed border-[#d6cbbd] bg-[#fcf9f5] text-xs text-[#6e5d4f] text-center">No branch PDFs uploaded yet for animated branch map. Upload district PDFs above to see every branch animated on Sindh map.</div>`;
-                } else {
-                    listEl.innerHTML = branchNodes.sort((a, b) => b.pct - a.pct).map(n => {
-                        const isVeryHigh = n.pct > 10;
-                        const isHigh = n.pct > 5 && n.pct <= 10;
+                listEl.innerHTML = branchNodes.length === 0
+                    ? `<div class="p-4 rounded-xl border border-dashed border-[#d6cbbd] bg-[#fcf9f5] text-xs text-[#6e5d4f] text-center">No branch PDFs uploaded yet for animated branch map.</div>`
+                    : branchNodes.sort((a, b) => b.pct - a.pct).map(n => {
+                        const isVeryHigh = n.pct > 10, isHigh = n.pct > 5 && n.pct <= 10;
                         const cardCls = isVeryHigh ? 'very-high-card-pulse' : (isHigh ? 'high-risk-card-pulse' : 'border-[#e6d8c5] bg-[#fcf9f5]');
                         return `<button onclick="openDistrictBranches('${n.slot.id}')" class="w-full text-left p-2 rounded-xl border ${cardCls} hover:border-[#b85a08] flex items-center justify-between transition">
                             <div class="flex items-center gap-2 min-w-0">
@@ -2497,39 +2225,22 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                             <span class="text-[11px] font-extrabold shrink-0 ml-2 ${isVeryHigh ? 'px-2 py-0.5 rounded-full bg-red-600 text-white emergency-badge' : ''}" style="${isVeryHigh ? 'background-color:#991b1b;color:#ffffff;' : `color:${n.col}`}">${fmtPct(n.pct)}</span>
                         </button>`;
                     }).join('');
-                }
                 return;
             }
 
             nodesLayer.innerHTML = slots.map(s => {
-                const brs = getSlotBranches(s);
-                const has = brs.length > 0;
-                const sm = has ? summarizeBranches(brs) : { pct: 0 };
-                const col = getHexColor(sm.pct, has);
-                const isVeryHigh = has && sm.pct > 10;
-                const isHighRisk = has && sm.pct > 5 && sm.pct <= 10;
+                const brs = getSlotBranches(s), has = brs.length > 0, sm = has ? summarizeBranches(brs) : { pct: 0 }, col = getHexColor(sm.pct, has);
+                const isVeryHigh = has && sm.pct > 10, isHighRisk = has && sm.pct > 5 && sm.pct <= 10;
                 return `<g class="sindh-district-node" onclick="openDistrictBranches('${s.id}')">
-                    ${isVeryHigh ? `
-                        <circle cx="${s.x}" cy="${s.y}" r="13" fill="rgba(220,38,38,0.24)" stroke="#dc2626" stroke-width="2.6" class="high-risk-pulse-ring"/>
-                        <circle cx="${s.x}" cy="${s.y}" r="13" fill="none" stroke="#f97316" stroke-width="2" class="high-risk-pulse-ring-delayed"/>
-                        <circle cx="${s.x}" cy="${s.y}" r="19" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5" class="vvip-radar-ring" opacity="0.85"/>
-                    ` : (isHighRisk ? `
-                        <circle cx="${s.x}" cy="${s.y}" r="12" fill="rgba(234,88,12,0.20)" stroke="#ea580c" stroke-width="2.2" class="high-risk-alert-ring"/>
-                    ` : '')}
-                    <g class="${isVeryHigh ? 'very-high-dot-beat' : (isHighRisk ? 'high-risk-dot-pulse' : '')}">
-                        <circle cx="${s.x}" cy="${s.y}" r="${has ? 9.5 : 7}" fill="${col}" stroke="#fff" stroke-width="2.2"/>
-                    </g>
+                    ${isVeryHigh ? `<circle cx="${s.x}" cy="${s.y}" r="13" fill="rgba(220,38,38,0.24)" stroke="#dc2626" stroke-width="2.6" class="high-risk-pulse-ring"/><circle cx="${s.x}" cy="${s.y}" r="13" fill="none" stroke="#f97316" stroke-width="2" class="high-risk-pulse-ring-delayed"/><circle cx="${s.x}" cy="${s.y}" r="19" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5" class="vvip-radar-ring" opacity="0.85"/>` : (isHighRisk ? `<circle cx="${s.x}" cy="${s.y}" r="12" fill="rgba(234,88,12,0.20)" stroke="#ea580c" stroke-width="2.2" class="high-risk-alert-ring"/>` : '')}
+                    <g class="${isVeryHigh ? 'very-high-dot-beat' : (isHighRisk ? 'high-risk-dot-pulse' : '')}"><circle cx="${s.x}" cy="${s.y}" r="${has ? 9.5 : 7}" fill="${col}" stroke="#fff" stroke-width="2.2"/></g>
                     <text x="${s.x}" y="${s.y - 13}" text-anchor="middle" fill="${isVeryHigh ? '#b91c1c' : (isHighRisk ? '#c2410c' : '#2b2118')}" font-size="8.5" font-weight="800">${s.name}</text>
                 </g>`;
             }).join('');
 
             listEl.innerHTML = slots.map(s => {
-                const brs = getSlotBranches(s);
-                const has = brs.length > 0;
-                const sm = has ? summarizeBranches(brs) : { pct: 0 };
-                const col = getHexColor(sm.pct, has);
-                const isVeryHigh = has && sm.pct > 10;
-                const isHighRisk = has && sm.pct > 5 && sm.pct <= 10;
+                const brs = getSlotBranches(s), has = brs.length > 0, sm = has ? summarizeBranches(brs) : { pct: 0 }, col = getHexColor(sm.pct, has);
+                const isVeryHigh = has && sm.pct > 10, isHighRisk = has && sm.pct > 5 && sm.pct <= 10;
                 const cardCls = isVeryHigh ? 'very-high-card-pulse' : (isHighRisk ? 'high-risk-card-pulse' : 'border-[#e6d8c5] bg-[#fcf9f5]');
                 return `<button onclick="openDistrictBranches('${s.id}')" class="w-full text-left p-2 rounded-xl border ${cardCls} hover:border-[#b85a08] flex items-center justify-between transition">
                     <div class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full ${isVeryHigh ? 'emergency-badge' : (isHighRisk ? 'high-risk-dot-pulse' : '')}" style="background:${col}"></span><div><div class="text-[11px] font-bold ${isVeryHigh ? 'text-red-800' : (isHighRisk ? 'text-orange-800' : '')}">${s.num}. ${s.name}</div><div class="text-[9.5px] text-[#6e5d4f]">${s.zone === 'SUK' ? 'Zone Sukkur' : 'Zone Hyderabad'}</div></div></div>
@@ -2538,11 +2249,6 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             }).join('');
         }
 
-        
-        function setHOReportMode(mode) {
-            activeHOReportMode = 'consolidated';
-            renderReconciliation();
-        }
         async function handleHOReportUpload(input) {
             const file = input.files && input.files[0];
             if (!file) return;
@@ -2564,89 +2270,39 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                         if (line) fullLines.push(line);
                     });
                 }
-
-                // Parse consolidated HO report via exact PA column parser (includes yearBreakdown per FY)
                 const branches = parseSRSOLinesPA(fullLines, 'Head Office', 'HO');
                 let totals = summarizeBranches(branches);
-
                 const yearBreakdown = {};
                 branches.forEach(b => {
                     Object.keys(b.yearBreakdown || {}).forEach(fy => {
                         const src = b.yearBreakdown[fy];
-                        if (!yearBreakdown[fy]) {
-                            yearBreakdown[fy] = { loans: 0, disbPA: 0, duesPA: 0, recoveryPA: 0, overduePA: 0, notYetDuePA: 0, overdueClients: 0 };
-                        }
-                        yearBreakdown[fy].loans += (src.loans || 0);
-                        yearBreakdown[fy].disbPA += (src.disbPA || 0);
-                        yearBreakdown[fy].duesPA += (src.duesPA || 0);
-                        yearBreakdown[fy].recoveryPA += (src.recoveryPA || 0);
-                        yearBreakdown[fy].overduePA += (src.overduePA || 0);
-                        yearBreakdown[fy].notYetDuePA += (src.notYetDuePA || 0);
+                        if (!yearBreakdown[fy]) yearBreakdown[fy] = { loans: 0, disbPA: 0, duesPA: 0, recoveryPA: 0, overduePA: 0, notYetDuePA: 0, overdueClients: 0 };
+                        yearBreakdown[fy].loans += (src.loans || 0); yearBreakdown[fy].disbPA += (src.disbPA || 0);
+                        yearBreakdown[fy].duesPA += (src.duesPA || 0); yearBreakdown[fy].recoveryPA += (src.recoveryPA || 0);
+                        yearBreakdown[fy].overduePA += (src.overduePA || 0); yearBreakdown[fy].notYetDuePA += (src.notYetDuePA || 0);
                         yearBreakdown[fy].overdueClients += (src.overdueClients || 0);
                     });
                 });
-
-                const numRe = /-?[\d,]+(?:\.\d+)?/g;
-                if (branches.length === 0) {
-                    let bestNums = null;
-                    fullLines.forEach(l => {
-                        if (/grand\s*total|head\s*office\s*total|total\s+srso/i.test(l)) {
-                            const m = l.match(numRe);
-                            if (m && m.length >= 6) {
-                                const nums = m.map(x => Number(x.replace(/,/g, '')));
-                                if (!bestNums || nums.length > bestNums.length) bestNums = nums;
-                            }
-                        }
-                    });
-                    if (bestNums) {
-                        totals = {
-                            loans: Math.round(bestNums[0] || 0),
-                            disbPA: Math.round(bestNums[1] || 0),
-                            duesPA: Math.round(bestNums[3] || 0),
-                            recoveryPA: Math.round(bestNums[6] || 0),
-                            overduePA: Math.round(bestNums[10] || bestNums[4] || 0),
-                            notYetDuePA: Math.round(bestNums[13] || bestNums[5] || 0),
-                            overdueClients: Math.round(bestNums[9] || 0)
-                        };
-                    }
-                }
-
-                hoReportData = {
-                    fileName: file.name,
-                    uploadedAt: new Date().toLocaleString(),
-                    branchCount: branches.length,
-                    totals,
-                    yearBreakdown
-                };
-                hoYearlyReportData = null;
-                activeHOReportMode = 'consolidated';
-                saveStorage();
-                renderReconciliation();
+                hoReportData = { fileName: file.name, uploadedAt: new Date().toLocaleString(), branchCount: branches.length, totals, yearBreakdown };
+                hoYearlyReportData = null; activeHOReportMode = 'consolidated';
+                saveStorage(); renderReconciliation();
                 showToast(`Consolidated HO Report "${file.name}" loaded.`, 'success');
             } catch (err) {
                 showToast(`Error reading HO report: ${err.message}`, 'error');
-            } finally {
-                if (input) input.value = '';
-            }
+            } finally { if (input) input.value = ''; }
         }
 
         function clearHOReport() {
-            hoReportData = null;
-            hoYearlyReportData = null;
-            saveStorage();
-            renderReconciliation();
+            hoReportData = null; hoYearlyReportData = null; saveStorage(); renderReconciliation();
             showToast('Cleared Head Office report.', 'success');
         }
 
         function renderReconciliation() {
             const tbody = document.getElementById('reconcileTableBody');
             if (!tbody) return;
-
-            const allBranches = districtSlots.flatMap(s => getSlotBranches(s));
-            const distSum = summarizeBranches(allBranches);
+            const distSum = summarizeBranches(districtSlots.flatMap(s => getSlotBranches(s)));
             const ho = hoReportData ? hoReportData.totals : null;
             const hoYB = (hoReportData && hoReportData.yearBreakdown) ? hoReportData.yearBreakdown : {};
-
             const hoLbl = document.getElementById('hoReportFileLabel');
             if (hoReportData) {
                 const yrCount = Object.keys(hoYB).length;
@@ -2656,116 +2312,59 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             }
 
             const metrics = [
-                { key: 'loans', label: 'Total Loans' },
-                { key: 'disbPA', label: 'Disbursement (PA)' },
-                { key: 'duesPA', label: 'Dues (PA)' },
-                { key: 'recoveryPA', label: 'Recovery (PA)' },
-                { key: 'overduePA', label: 'Over Due (PA)' },
-                { key: 'notYetDuePA', label: 'Not Yet Due (PA)' },
+                { key: 'loans', label: 'Total Loans' }, { key: 'disbPA', label: 'Disbursement (PA)' }, { key: 'duesPA', label: 'Dues (PA)' },
+                { key: 'recoveryPA', label: 'Recovery (PA)' }, { key: 'overduePA', label: 'Over Due (PA)' }, { key: 'notYetDuePA', label: 'Not Yet Due (PA)' },
                 { key: 'overdueClients', label: 'OD Clients' }
             ];
-
             let allMatch = true;
             tbody.innerHTML = metrics.map(m => {
-                const dVal = distSum[m.key] || 0;
-                const hVal = ho ? (ho[m.key] || 0) : null;
-                const diff = hVal === null ? null : dVal - hVal;
+                const dVal = distSum[m.key] || 0, hVal = ho ? (ho[m.key] || 0) : null, diff = hVal === null ? null : dVal - hVal;
                 const isMatch = diff !== null && Math.abs(diff) <= 1;
                 if (diff !== null && !isMatch) allMatch = false;
-
-                const statusBadge = hVal === null
-                    ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-100 text-slate-600">No HO PDF</span>'
-                    : (isMatch
-                        ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">Matched</span>'
-                        : '<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-red-100 text-red-800">Variance</span>');
-
-                return `<tr class="hover:bg-[#fff5eb]">
-                    <td class="px-3 py-2.5 font-bold">${m.label}</td>
-                    <td class="px-3 py-2.5 text-right font-semibold">${fmt(dVal)}</td>
-                    <td class="px-3 py-2.5 text-right font-semibold">${hVal === null ? '—' : fmt(hVal)}</td>
-                    <td class="px-3 py-2.5 text-right font-bold ${diff === null ? 'text-slate-400' : (isMatch ? 'text-emerald-700' : 'text-red-700')}">${diff === null ? '—' : (diff > 0 ? '+' : '') + fmt(diff)}</td>
-                    <td class="px-3 py-2.5 text-center">${statusBadge}</td>
-                </tr>`;
+                const statusBadge = hVal === null ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-100 text-slate-600">No HO PDF</span>'
+                    : (isMatch ? '<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">Matched</span>' : '<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-red-100 text-red-800">Variance</span>');
+                return `<tr class="hover:bg-[#fff5eb]"><td class="px-3 py-2.5 font-bold">${m.label}</td><td class="px-3 py-2.5 text-right font-semibold">${fmt(dVal)}</td><td class="px-3 py-2.5 text-right font-semibold">${hVal === null ? '—' : fmt(hVal)}</td><td class="px-3 py-2.5 text-right font-bold ${diff === null ? 'text-slate-400' : (isMatch ? 'text-emerald-700' : 'text-red-700')}">${diff === null ? '—' : (diff > 0 ? '+' : '') + fmt(diff)}</td><td class="px-3 py-2.5 text-center">${statusBadge}</td></tr>`;
             }).join('');
 
             const overallBadge = document.getElementById('hoReconcileOverallBadge');
-            if (!ho) {
-                overallBadge.className = 'px-3 py-1 rounded-full font-bold bg-slate-100 text-slate-700';
-                overallBadge.textContent = 'Upload HO Report to Reconcile';
-            } else if (allMatch) {
-                overallBadge.className = 'px-3 py-1 rounded-full font-bold bg-emerald-100 text-emerald-800';
-                overallBadge.textContent = '100% Reconciled (Matched)';
-            } else {
-                overallBadge.className = 'px-3 py-1 rounded-full font-bold bg-red-100 text-red-800';
-                overallBadge.textContent = 'Difference Detected';
-            }
+            if (!ho) { overallBadge.className = 'px-3 py-1 rounded-full font-bold bg-slate-100 text-slate-700'; overallBadge.textContent = 'Upload HO Report to Reconcile'; }
+            else if (allMatch) { overallBadge.className = 'px-3 py-1 rounded-full font-bold bg-emerald-100 text-emerald-800'; overallBadge.textContent = '100% Reconciled (Matched)'; }
+            else { overallBadge.className = 'px-3 py-1 rounded-full font-bold bg-red-100 text-red-800'; overallBadge.textContent = 'Difference Detected'; }
 
-            // Year-wise Reconciliation Table
             const yBody = document.getElementById('reconcileYearlyTableBody');
             const yBadge = document.getElementById('hoYearlyReconcileBadge');
             if (yBody) {
                 const yearSet = new Set([...Object.keys(hoYB)]);
-                districtSlots.forEach(s => {
-                    (s.branches || []).forEach(b => {
-                        Object.keys(b.yearBreakdown || {}).forEach(fy => yearSet.add(fy));
-                    });
-                });
+                districtSlots.forEach(s => (s.branches || []).forEach(b => Object.keys(b.yearBreakdown || {}).forEach(fy => yearSet.add(fy))));
                 const years = Array.from(yearSet).sort();
                 let varianceYears = 0;
-
-                const diffCell = d => {
-                    const isOk = Math.abs(d) <= 1;
-                    return `<td class="px-2.5 py-2 text-right font-bold ${isOk ? 'text-emerald-700' : 'text-red-700'}">${d > 0 ? '+' : ''}${fmt(d)}</td>`;
-                };
-
+                const diffCell = d => `<td class="px-2.5 py-2 text-right font-bold ${Math.abs(d) <= 1 ? 'text-emerald-700' : 'text-red-700'}">${d > 0 ? '+' : ''}${fmt(d)}</td>`;
                 if (!ho) {
                     yBody.innerHTML = '<tr><td colspan="9" class="px-3 py-5 text-center text-[#6e5d4f]">Upload Consolidated HO PDF above to see year-wise variance.</td></tr>';
-                    if (yBadge) {
-                        yBadge.className = 'px-2.5 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-600';
-                        yBadge.textContent = 'Upload HO PDF to check years';
-                    }
-                } else if (years.length === 0) {
-                    yBody.innerHTML = '<tr><td colspan="9" class="px-3 py-5 text-center text-[#6e5d4f]">No year-wise rows found in uploaded PDFs.</td></tr>';
-                    if (yBadge) {
-                        yBadge.className = 'px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800';
-                        yBadge.textContent = 'No FY rows detected';
-                    }
+                    if (yBadge) { yBadge.className = 'px-2.5 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-600'; yBadge.textContent = 'Upload HO PDF to check years'; }
                 } else {
                     yBody.innerHTML = years.map(fy => {
                         const dSum = summarizeBranches(districtSlots.flatMap(s => getSlotBranches(s, fy)));
                         const hSum = hoYB[fy] || { loans: 0, disbPA: 0, duesPA: 0, recoveryPA: 0, overduePA: 0, notYetDuePA: 0, overdueClients: 0 };
-                        const dLoans = (dSum.loans || 0) - (hSum.loans || 0);
-                        const dDisb  = (dSum.disbPA || 0) - (hSum.disbPA || 0);
-                        const dDues  = (dSum.duesPA || 0) - (hSum.duesPA || 0);
-                        const dRec   = (dSum.recoveryPA || 0) - (hSum.recoveryPA || 0);
-                        const dOD    = (dSum.overduePA || 0) - (hSum.overduePA || 0);
-                        const dNYD   = (dSum.notYetDuePA || 0) - (hSum.notYetDuePA || 0);
-                        const dODC   = (dSum.overdueClients || 0) - (hSum.overdueClients || 0);
-                        const ok = [dLoans, dDisb, dDues, dRec, dOD, dNYD, dODC].every(x => Math.abs(x) <= 1);
+                        const diffs = [
+                            (dSum.loans || 0) - (hSum.loans || 0), (dSum.disbPA || 0) - (hSum.disbPA || 0),
+                            (dSum.duesPA || 0) - (hSum.duesPA || 0), (dSum.recoveryPA || 0) - (hSum.recoveryPA || 0),
+                            (dSum.overduePA || 0) - (hSum.overduePA || 0), (dSum.notYetDuePA || 0) - (hSum.notYetDuePA || 0),
+                            (dSum.overdueClients || 0) - (hSum.overdueClients || 0)
+                        ];
+                        const ok = diffs.every(x => Math.abs(x) <= 1);
                         if (!ok) varianceYears++;
-                        return `<tr class="${ok ? 'hover:bg-[#fff5eb]' : 'bg-red-50/70 hover:bg-red-50'}">
-                            <td class="px-2.5 py-2 font-bold ${ok ? 'text-[#2b2118]' : 'text-red-900'}">${fy}</td>
-                            ${diffCell(dLoans)}${diffCell(dDisb)}${diffCell(dDues)}${diffCell(dRec)}${diffCell(dOD)}${diffCell(dNYD)}${diffCell(dODC)}
-                            <td class="px-2.5 py-2 text-center">${ok ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800">Matched</span>' : '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-red-100 text-red-800">Variance</span>'}</td>
-                        </tr>`;
+                        return `<tr class="${ok ? 'hover:bg-[#fff5eb]' : 'bg-red-50/70 hover:bg-red-50'}"><td class="px-2.5 py-2 font-bold ${ok ? 'text-[#2b2118]' : 'text-red-900'}">${fy}</td>${diffs.map(diffCell).join('')}<td class="px-2.5 py-2 text-center">${ok ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800">Matched</span>' : '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-red-100 text-red-800">Variance</span>'}</td></tr>`;
                     }).join('');
-
                     if (yBadge) {
-                        if (varianceYears === 0) {
-                            yBadge.className = 'px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800';
-                            yBadge.textContent = `All ${years.length} Years Matched`;
-                        } else {
-                            yBadge.className = 'px-2.5 py-1 rounded-full text-xs font-bold bg-red-100 text-red-800';
-                            yBadge.textContent = `Variance in ${varianceYears} Year(s)`;
-                        }
+                        yBadge.className = `px-2.5 py-1 rounded-full text-xs font-bold ${varianceYears === 0 ? 'bg-emerald-100 text-emerald-800' : 'bg-red-100 text-red-800'}`;
+                        yBadge.textContent = varianceYears === 0 ? `All ${years.length} Years Matched` : `Variance in ${varianceYears} Year(s)`;
                     }
                 }
             }
 
-            const sukSlots = districtSlots.filter(s => s.zone === 'SUK');
-            const hydSlots = districtSlots.filter(s => s.zone === 'HYD');
-            const sukSum = summarizeBranches(sukSlots.flatMap(s => getSlotBranches(s)));
-            const hydSum = summarizeBranches(hydSlots.flatMap(s => getSlotBranches(s)));
+            const sukSlots = districtSlots.filter(s => s.zone === 'SUK'), hydSlots = districtSlots.filter(s => s.zone === 'HYD');
+            const sukSum = summarizeBranches(sukSlots.flatMap(s => getSlotBranches(s))), hydSum = summarizeBranches(hydSlots.flatMap(s => getSlotBranches(s)));
             document.getElementById('recSukSummary').textContent = `Loaded: ${sukSlots.filter(s => s.branches.length > 0).length} / ${sukSlots.length} Districts`;
             document.getElementById('recSukDetail').textContent = `Disb PA: ${fmt(sukSum.disbPA)} • Dues PA: ${fmt(sukSum.duesPA)} • Rec PA: ${fmt(sukSum.recoveryPA)} • OD PA: ${fmt(sukSum.overduePA)}`;
             document.getElementById('recHydSummary').textContent = `Loaded: ${hydSlots.filter(s => s.branches.length > 0).length} / ${hydSlots.length} Districts`;
@@ -2775,22 +2374,11 @@ th, td { border-bottom: 1px solid #f2e8dc; }
         function renderYearlyDashboard() {
             const tbody = document.getElementById('yearlyDashboardBody');
             if (!tbody) return;
-            if (typeof Chart === 'undefined') {
-                setTimeout(renderYearlyDashboard, 250);
-                return;
-            }
-            if (!tbody) return;
+            if (typeof Chart === 'undefined') { setTimeout(renderYearlyDashboard, 250); return; }
             const slots = getVisibleSlots();
-            const scopeLabel = activeZoneView === 'HO' ? 'Head Office (1–21)' : (activeZoneView === 'SUK' ? 'Zone Sukkur (1–11)' : 'Zone Hyderabad (12–21)');
             const badge = document.getElementById('yearlyZoneScopeBadge');
-            if (badge) badge.textContent = `Scope: ${scopeLabel}`;
-
-            const rows = DEFAULT_FISCAL_YEARS.map(fy => {
-                const brs = slots.flatMap(s => getSlotBranches(s, fy));
-                const sm = summarizeBranches(brs);
-                return { fy, ...sm };
-            });
-
+            if (badge) badge.textContent = `Scope: ${activeZoneView === 'HO' ? 'Head Office (1–21)' : (activeZoneView === 'SUK' ? 'Zone Sukkur (1–11)' : 'Zone Hyderabad (12–21)')}`;
+            const rows = DEFAULT_FISCAL_YEARS.map(fy => ({ fy, ...summarizeBranches(slots.flatMap(s => getSlotBranches(s, fy))) }));
             tbody.innerHTML = rows.map(r => `<tr class="hover:bg-[#fff5eb]">
                 <td class="px-3 py-2.5 font-bold">${r.fy}</td>
                 <td class="px-3 py-2.5 text-right font-semibold">${fmt(r.disbPA)} <span class="text-[10px] text-[#6e5d4f]">(${r.disbPA >= 1e9 ? (r.disbPA/1e9).toFixed(2)+'B' : (r.disbPA/1e6).toFixed(1)+'M'})</span></td>
@@ -2808,14 +2396,11 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 if (chartYearlyDisbOD) { chartYearlyDisbOD.destroy(); chartYearlyDisbOD = null; }
                 chartYearlyDisbOD = new Chart(elDisbOD.getContext('2d'), {
                     type: 'bar',
-                    data: {
-                        labels: rows.map(r => r.fy),
-                        datasets: [
-                            { label: 'Disbursement (M PKR)', data: rows.map(r => Number((r.disbPA / 1e6).toFixed(2))), backgroundColor: '#b5b31a' },
-                            { label: 'Not Yet Due (M PKR)', data: rows.map(r => Number((r.notYetDuePA / 1e6).toFixed(2))), backgroundColor: '#f59e0b' },
-                            { label: 'Overdue (M PKR)', data: rows.map(r => Number((r.overduePA / 1e6).toFixed(2))), backgroundColor: '#dc2626' }
-                        ]
-                    },
+                    data: { labels: rows.map(r => r.fy), datasets: [
+                        { label: 'Disbursement (M PKR)', data: rows.map(r => Number((r.disbPA / 1e6).toFixed(2))), backgroundColor: '#b5b31a' },
+                        { label: 'Not Yet Due (M PKR)', data: rows.map(r => Number((r.notYetDuePA / 1e6).toFixed(2))), backgroundColor: '#f59e0b' },
+                        { label: 'Overdue (M PKR)', data: rows.map(r => Number((r.overduePA / 1e6).toFixed(2))), backgroundColor: '#dc2626' }
+                    ]},
                     options: getChartThemeOptions()
                 });
             }
@@ -2825,236 +2410,86 @@ th, td { border-bottom: 1px solid #f2e8dc; }
                 if (chartYearlyClients) { chartYearlyClients.destroy(); chartYearlyClients = null; }
                 chartYearlyClients = new Chart(elClients.getContext('2d'), {
                     type: 'line',
-                    data: {
-                        labels: rows.map(r => r.fy),
-                        datasets: [
-                            { label: 'Disbursed Loans (Clients)', data: rows.map(r => r.loans), borderColor: '#6e3303', backgroundColor: 'rgba(181,179,26,0.18)', fill: true, tension: 0.25 },
-                            { label: 'OD Clients', data: rows.map(r => r.overdueClients), borderColor: '#dc2626', backgroundColor: 'rgba(220,38,38,0.12)', fill: false, tension: 0.25 }
-                        ]
-                    },
+                    data: { labels: rows.map(r => r.fy), datasets: [
+                        { label: 'Disbursed Loans (Clients)', data: rows.map(r => r.loans), borderColor: '#6e3303', backgroundColor: 'rgba(181,179,26,0.18)', fill: true, tension: 0.25 },
+                        { label: 'OD Clients', data: rows.map(r => r.overdueClients), borderColor: '#dc2626', backgroundColor: 'rgba(220,38,38,0.12)', fill: false, tension: 0.25 }
+                    ]},
                     options: getChartThemeOptions()
                 });
             }
         }
 
-
         function openYearlyODDrilldown(fy) {
             const panel = document.getElementById('yearlyODDrilldownPanel');
             if (!panel) return;
-            const slots = getVisibleSlots();
-            const items = [];
-            slots.forEach(s => {
-                getSlotBranches(s, fy).forEach(b => {
-                    if ((b.overdueClients || 0) > 0 || (b.overduePA || 0) > 0) {
-                        const pct = b.duesPA > 0 ? (b.overduePA / b.duesPA) * 100 : 0;
-                        items.push({ ...b, pct });
-                    }
-                });
-            });
+            const slots = getVisibleSlots(), items = [];
+            slots.forEach(s => getSlotBranches(s, fy).forEach(b => {
+                if ((b.overdueClients || 0) > 0 || (b.overduePA || 0) > 0) items.push({ ...b, pct: b.duesPA > 0 ? (b.overduePA / b.duesPA) * 100 : 0 });
+            }));
             items.sort((a, b) => (b.overdueClients || 0) - (a.overdueClients || 0));
-
             const totalODClients = items.reduce((acc, x) => acc + (x.overdueClients || 0), 0);
-            const top10Items = items.slice(0, 10);
-            const remainingItems = items.slice(10);
+            const top10Items = items.slice(0, 10), remainingItems = items.slice(10);
             const remainingODClients = remainingItems.reduce((acc, x) => acc + (x.overdueClients || 0), 0);
             document.getElementById('yearlyODDrilldownTitle').textContent = `FY ${fy} — OD Clients Breakdown (${fmt(totalODClients)} Clients across ${items.length} Branches)`;
             document.getElementById('yearlyODDrilldownMeta').textContent = `Scope: ${activeZoneView === 'HO' ? 'Head Office (1–21)' : activeZoneView} • Sorted highest to lowest OD Clients`;
-
-            const sumLoans = items.reduce((a, x) => a + (x.loans || 0), 0);
-            const sumDisb  = items.reduce((a, x) => a + (x.disbPA || 0), 0);
-            const sumDues  = items.reduce((a, x) => a + (x.duesPA || 0), 0);
-            const sumRec   = items.reduce((a, x) => a + (x.recoveryPA || 0), 0);
-            const sumOD    = items.reduce((a, x) => a + (x.overduePA || 0), 0);
-            const sumPct   = sumDues > 0 ? (sumOD / sumDues) * 100 : 0;
-
             document.getElementById('yearlyODDrilldownBody').innerHTML = items.length === 0
                 ? '<tr><td colspan="10" class="px-4 py-6 text-center text-sm text-[#6e5d4f]">No OD Clients recorded for this fiscal year.</td></tr>'
-                : items.map(x => `<tr class="hover:bg-red-50/70">
-                    <td class="px-3 py-2 text-xs font-bold">${x.zone}</td>
-                    <td class="px-3 py-2 font-semibold">${x.district}</td>
-                    <td class="px-3 py-2 font-bold">${x.branch}</td>
-                    <td class="px-3 py-2 text-right">${fmt(x.loans)}</td>
-                    <td class="px-3 py-2 text-right">${fmt(x.disbPA)}</td>
-                    <td class="px-3 py-2 text-right">${fmt(x.duesPA)}</td>
-                    <td class="px-3 py-2 text-right text-emerald-700">${fmt(x.recoveryPA)}</td>
-                    <td class="px-3 py-2 text-right font-extrabold text-red-700">${fmt(x.overdueClients)}</td>
-                    <td class="px-3 py-2 text-right font-semibold">${fmt(x.overduePA)}</td>
-                    <td class="px-3 py-2 text-right font-bold text-[#b85a08]">${fmtPct(x.pct)}</td>
-                </tr>`).join('') + `
-                <tr class="bg-red-100/90 border-t-2 border-red-500 font-extrabold text-[#2b2118]">
-                    <td class="px-3 py-2.5" colspan="3">TOTAL (${items.length} Branches)</td>
-                    <td class="px-3 py-2.5 text-right">${fmt(sumLoans)}</td>
-                    <td class="px-3 py-2.5 text-right">${fmt(sumDisb)}</td>
-                    <td class="px-3 py-2.5 text-right">${fmt(sumDues)}</td>
-                    <td class="px-3 py-2.5 text-right text-emerald-800">${fmt(sumRec)}</td>
-                    <td class="px-3 py-2.5 text-right text-red-800">${fmt(totalODClients)}</td>
-                    <td class="px-3 py-2.5 text-right text-red-800">${fmt(sumOD)}</td>
-                    <td class="px-3 py-2.5 text-right text-[#b85a08]">${fmtPct(sumPct)}</td>
-                </tr>`;
+                : items.map(x => `<tr class="hover:bg-red-50/70"><td class="px-3 py-2 text-xs font-bold">${x.zone}</td><td class="px-3 py-2 font-semibold">${x.district}</td><td class="px-3 py-2 font-bold">${x.branch}</td><td class="px-3 py-2 text-right">${fmt(x.loans)}</td><td class="px-3 py-2 text-right">${fmt(x.disbPA)}</td><td class="px-3 py-2 text-right">${fmt(x.duesPA)}</td><td class="px-3 py-2 text-right text-emerald-700">${fmt(x.recoveryPA)}</td><td class="px-3 py-2 text-right font-extrabold text-red-700">${fmt(x.overdueClients)}</td><td class="px-3 py-2 text-right font-semibold">${fmt(x.overduePA)}</td><td class="px-3 py-2 text-right font-bold text-[#b85a08]">${fmtPct(x.pct)}</td></tr>`).join('');
 
-            const top = top10Items;
-            const chartLabels = top.map(x => `${x.district}: ${x.branch}`);
-            const chartValues = top.map(x => x.overdueClients || 0);
-            if (remainingItems.length > 0) {
-                chartLabels.push(`Other ${remainingItems.length} Branches (Remaining)`);
-                chartValues.push(remainingODClients);
-            }
+            const chartLabels = top10Items.map(x => `${x.district}: ${x.branch}`);
+            const chartValues = top10Items.map(x => x.overdueClients || 0);
+            if (remainingItems.length > 0) { chartLabels.push(`Other ${remainingItems.length} Branches (Remaining)`); chartValues.push(remainingODClients); }
             const remNoteEl = document.getElementById('yearlyODRemainingNote');
-            if (remNoteEl) {
-                remNoteEl.textContent = remainingItems.length > 0
-                    ? `Top 10 shown above • Remaining ${remainingItems.length} branches: ${fmt(remainingODClients)} OD Clients`
-                    : `All ${items.length} branches included in chart.`;
-            }
+            if (remNoteEl) remNoteEl.textContent = remainingItems.length > 0 ? `Top 10 shown above • Remaining ${remainingItems.length} branches: ${fmt(remainingODClients)} OD Clients` : `All ${items.length} branches included in chart.`;
             const canvas = document.getElementById('chartYearlyODBranches');
             if (canvas && typeof Chart !== 'undefined') {
                 if (chartYearlyODBranches) chartYearlyODBranches.destroy();
                 chartYearlyODBranches = new Chart(canvas.getContext('2d'), {
                     type: 'bar',
-                    data: {
-                        labels: chartLabels,
-                        datasets: [{
-                            label: `OD Clients (${fy})`,
-                            data: chartValues,
-                            backgroundColor: chartLabels.map((lbl, idx) =>
-                                (remainingItems.length > 0 && idx === chartLabels.length - 1) ? '#991b1b' : '#dc2626'
-                            )
-                        }]
-                    },
-                    options: {
-                        responsive: true,
-                        maintainAspectRatio: false,
-                        indexAxis: 'y',
-                        plugins: {
-                            legend: { display: true }
-                        },
-                        scales: {
-                            x: { beginAtZero: true },
-                            y: {
-                                ticks: {
-                                    autoSkip: false,
-                                    font: { size: 11, weight: 'bold' },
-                                    color: '#2b2118'
-                                }
-                            }
-                        }
-                    }
+                    data: { labels: chartLabels, datasets: [{ label: `OD Clients (${fy})`, data: chartValues, backgroundColor: chartLabels.map((_, idx) => (remainingItems.length > 0 && idx === chartLabels.length - 1) ? '#991b1b' : '#dc2626') }] },
+                    options: { responsive: true, maintainAspectRatio: false, indexAxis: 'y', plugins: { legend: { display: true } }, scales: { x: { beginAtZero: true }, y: { ticks: { autoSkip: false, font: { size: 11, weight: 'bold' }, color: '#2b2118' } } } }
                 });
             }
-
             panel.classList.remove('hidden');
             panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         }
 
-
         let activePARMode = 'consolidated';
         function setPARMode(mode) {
             activePARMode = mode === 'yearly' ? 'yearly' : 'consolidated';
-            const cBtn = document.getElementById('parMode-consolidated');
-            const yBtn = document.getElementById('parMode-yearly');
-            if (cBtn) cBtn.className = 'px-3.5 py-1.5 rounded-xl text-xs font-bold ' + (mode === 'consolidated' ? 'srso-primary-btn' : 'bg-[#f5ede3] text-[#4a321c]');
-            if (yBtn) yBtn.className = 'px-3.5 py-1.5 rounded-xl text-xs font-bold ' + (mode === 'yearly' ? 'srso-primary-btn' : 'bg-[#f5ede3] text-[#4a321c]');
+            document.getElementById('parMode-consolidated').className = 'px-3.5 py-1.5 rounded-xl text-xs font-bold ' + (mode === 'consolidated' ? 'srso-primary-btn' : 'bg-[#f5ede3] text-[#4a321c]');
+            document.getElementById('parMode-yearly').className = 'px-3.5 py-1.5 rounded-xl text-xs font-bold ' + (mode === 'yearly' ? 'srso-primary-btn' : 'bg-[#f5ede3] text-[#4a321c]');
             renderPARReport();
         }
         function renderPARReport() {
-            const thead = document.getElementById('parTableHead');
-            const tbody = document.getElementById('parTableBody');
-            const strip = document.getElementById('parKpiStrip');
+            const thead = document.getElementById('parTableHead'), tbody = document.getElementById('parTableBody'), strip = document.getElementById('parKpiStrip');
             if (!thead || !tbody || !strip) return;
-
-            const slots = getVisibleSlots();
-            const allBrs = slots.flatMap(s => getSlotBranches(s));
-            const tot = summarizeBranches(allBrs);
-            const balancePA = tot.overduePA + tot.notYetDuePA;
-
+            const slots = getVisibleSlots(), tot = summarizeBranches(slots.flatMap(s => getSlotBranches(s))), balancePA = tot.overduePA + tot.notYetDuePA;
             strip.innerHTML = `
-                <div class="rounded-2xl p-4 border-2 border-[#c45e06] text-white" style="background:linear-gradient(135deg,#6e3303,#b85a08);">
-                    <div class="text-[11px] font-bold uppercase text-amber-100">Overall PAR % (OD / Dues)</div>
-                    <div class="text-2xl font-extrabold text-[#f7f579] mt-1">${fmtPct(tot.pct)}</div>
-                    <div class="text-xs text-amber-100 mt-0.5">Clients at Risk: <strong>${fmt(tot.overdueClients)}</strong></div>
-                </div>
-                <div class="rounded-2xl p-4 border-2 border-red-400 bg-red-50 text-red-900">
-                    <div class="text-[11px] font-bold uppercase">Over Due (PA) — At Risk</div>
-                    <div class="text-2xl font-extrabold mt-1">${fmt(tot.overduePA)}</div>
-                    <div class="text-xs mt-0.5">vs Disb: ${fmtPct(tot.disbPct)}</div>
-                </div>
-                <div class="rounded-2xl p-4 border-2 border-[#c28b2c] bg-[#fff3d6] text-[#4a2803]">
-                    <div class="text-[11px] font-bold uppercase">Not Yet Due (PA)</div>
-                    <div class="text-2xl font-extrabold mt-1">${fmt(tot.notYetDuePA)}</div>
-                    <div class="text-xs mt-0.5">Healthy Active Principal</div>
-                </div>
-                <div class="rounded-2xl p-4 border-2 border-[#15803d] text-white" style="background:linear-gradient(135deg,#065f46,#059669);">
-                    <div class="text-[11px] font-bold uppercase text-emerald-100">Portfolio Outstanding (PA)</div>
-                    <div class="text-2xl font-extrabold mt-1">${fmt(balancePA)}</div>
-                    <div class="text-xs text-emerald-100 mt-0.5">Recovery Rate: ${fmtPct(tot.recPct)}</div>
-                </div>`;
-
+                <div class="rounded-2xl p-4 border-2 border-[#c45e06] text-white" style="background:linear-gradient(135deg,#6e3303,#b85a08);"><div class="text-[11px] font-bold uppercase text-amber-100">Overall PAR % (OD / Dues)</div><div class="text-2xl font-extrabold text-[#f7f579] mt-1">${fmtPct(tot.pct)}</div><div class="text-xs text-amber-100 mt-0.5">Clients at Risk: <strong>${fmt(tot.overdueClients)}</strong></div></div>
+                <div class="rounded-2xl p-4 border-2 border-red-400 bg-red-50 text-red-900"><div class="text-[11px] font-bold uppercase">Over Due (PA) — At Risk</div><div class="text-2xl font-extrabold mt-1">${fmt(tot.overduePA)}</div><div class="text-xs mt-0.5">vs Disb: ${fmtPct(tot.disbPct)}</div></div>
+                <div class="rounded-2xl p-4 border-2 border-[#c28b2c] bg-[#fff3d6] text-[#4a2803]"><div class="text-[11px] font-bold uppercase">Not Yet Due (PA)</div><div class="text-2xl font-extrabold mt-1">${fmt(tot.notYetDuePA)}</div><div class="text-xs mt-0.5">Healthy Active Principal</div></div>
+                <div class="rounded-2xl p-4 border-2 border-[#15803d] text-white" style="background:linear-gradient(135deg,#065f46,#059669);"><div class="text-[11px] font-bold uppercase text-emerald-100">Portfolio Outstanding (PA)</div><div class="text-2xl font-extrabold mt-1">${fmt(balancePA)}</div><div class="text-xs text-emerald-100 mt-0.5">Recovery Rate: ${fmtPct(tot.recPct)}</div></div>`;
             if (activePARMode === 'yearly') {
-                thead.innerHTML = `<tr>
-                    <th class="px-3 py-3 font-bold">Fiscal Year</th>
-                    <th class="px-3 py-3 font-bold text-right">Disb. (PA)</th>
-                    <th class="px-3 py-3 font-bold text-right">Dues (PA)</th>
-                    <th class="px-3 py-3 font-bold text-right">Recovery (PA)</th>
-                    <th class="px-3 py-3 font-bold text-right">Over Due (PA)</th>
-                    <th class="px-3 py-3 font-bold text-right">Not Yet Due (PA)</th>
-                    <th class="px-3 py-3 font-bold text-right">OD Clients</th>
-                    <th class="px-3 py-3 font-bold text-right bg-[#fff3e4] text-[#b85a08]">PAR %</th>
-                </tr>`;
-                const rows = DEFAULT_FISCAL_YEARS.map(fy => ({ fy, ...summarizeBranches(slots.flatMap(s => getSlotBranches(s, fy))) }));
-                tbody.innerHTML = rows.map(r => `<tr class="hover:bg-[#fff5eb]">
-                    <td class="px-3 py-2.5 font-bold">${r.fy}</td>
-                    <td class="px-3 py-2.5 text-right">${fmt(r.disbPA)}</td>
-                    <td class="px-3 py-2.5 text-right">${fmt(r.duesPA)}</td>
-                    <td class="px-3 py-2.5 text-right text-emerald-700">${fmt(r.recoveryPA)}</td>
-                    <td class="px-3 py-2.5 text-right font-bold text-red-700">${fmt(r.overduePA)}</td>
-                    <td class="px-3 py-2.5 text-right">${fmt(r.notYetDuePA)}</td>
-                    <td class="px-3 py-2.5 text-right font-bold">${fmt(r.overdueClients)}</td>
-                    <td class="px-3 py-2.5 text-right font-extrabold bg-[#fff3e4] text-[#b85a08] whitespace-nowrap">${fmtPct(r.pct)}${getRiskBadge(r.pct)}</td>
-                </tr>`).join('');
+                thead.innerHTML = `<tr><th class="px-3 py-3 font-bold">Fiscal Year</th><th class="px-3 py-3 font-bold text-right">Disb. (PA)</th><th class="px-3 py-3 font-bold text-right">Dues (PA)</th><th class="px-3 py-3 font-bold text-right">Recovery (PA)</th><th class="px-3 py-3 font-bold text-right">Over Due (PA)</th><th class="px-3 py-3 font-bold text-right">Not Yet Due (PA)</th><th class="px-3 py-3 font-bold text-right">OD Clients</th><th class="px-3 py-3 font-bold text-right bg-[#fff3e4] text-[#b85a08]">PAR %</th></tr>`;
+                tbody.innerHTML = DEFAULT_FISCAL_YEARS.map(fy => {
+                    const r = { fy, ...summarizeBranches(slots.flatMap(s => getSlotBranches(s, fy))) };
+                    return `<tr class="hover:bg-[#fff5eb]"><td class="px-3 py-2.5 font-bold">${r.fy}</td><td class="px-3 py-2.5 text-right">${fmt(r.disbPA)}</td><td class="px-3 py-2.5 text-right">${fmt(r.duesPA)}</td><td class="px-3 py-2.5 text-right text-emerald-700">${fmt(r.recoveryPA)}</td><td class="px-3 py-2.5 text-right font-bold text-red-700">${fmt(r.overduePA)}</td><td class="px-3 py-2.5 text-right">${fmt(r.notYetDuePA)}</td><td class="px-3 py-2.5 text-right font-bold">${fmt(r.overdueClients)}</td><td class="px-3 py-2.5 text-right font-extrabold bg-[#fff3e4] text-[#b85a08] whitespace-nowrap">${fmtPct(r.pct)}${getRiskBadge(r.pct)}</td></tr>`;
+                }).join('');
             } else {
-                thead.innerHTML = `<tr>
-                    <th class="px-3 py-3 font-bold">Zone</th>
-                    <th class="px-3 py-3 font-bold">District</th>
-                    <th class="px-3 py-3 font-bold text-right">Disb. (PA)</th>
-                    <th class="px-3 py-3 font-bold text-right">Dues (PA)</th>
-                    <th class="px-3 py-3 font-bold text-right">Recovery (PA)</th>
-                    <th class="px-3 py-3 font-bold text-right">Over Due (PA)</th>
-                    <th class="px-3 py-3 font-bold text-right">Not Yet Due (PA)</th>
-                    <th class="px-3 py-3 font-bold text-right">OD Clients</th>
-                    <th class="px-3 py-3 font-bold text-right bg-[#fff3e4] text-[#b85a08]">PAR %</th>
-                </tr>`;
-                const rows = slots.map(s => ({ s, ...summarizeBranches(getSlotBranches(s)) }));
-                tbody.innerHTML = rows.map(r => `<tr class="hover:bg-[#fff5eb]">
-                    <td class="px-3 py-2.5 text-xs font-bold">${r.s.zone === 'SUK' ? 'Sukkur' : 'Hyderabad'}</td>
-                    <td class="px-3 py-2.5 font-bold">${r.s.num}. ${r.s.name}</td>
-                    <td class="px-3 py-2.5 text-right">${fmt(r.disbPA)}</td>
-                    <td class="px-3 py-2.5 text-right">${fmt(r.duesPA)}</td>
-                    <td class="px-3 py-2.5 text-right text-emerald-700">${fmt(r.recoveryPA)}</td>
-                    <td class="px-3 py-2.5 text-right font-bold text-red-700">${fmt(r.overduePA)}</td>
-                    <td class="px-3 py-2.5 text-right">${fmt(r.notYetDuePA)}</td>
-                    <td class="px-3 py-2.5 text-right font-bold">${fmt(r.overdueClients)}</td>
-                    <td class="px-3 py-2.5 text-right font-extrabold bg-[#fff3e4] text-[#b85a08] whitespace-nowrap">${fmtPct(r.pct)}${getRiskBadge(r.pct)}</td>
-                </tr>`).join('') + `
-                <tr class="bg-[#fff3e4] border-t-2 border-[#b85a08] font-extrabold text-[#2b2118]">
-                    <td class="px-3 py-2.5" colspan="2">GRAND TOTAL</td>
-                    <td class="px-3 py-2.5 text-right">${fmt(tot.disbPA)}</td>
-                    <td class="px-3 py-2.5 text-right">${fmt(tot.duesPA)}</td>
-                    <td class="px-3 py-2.5 text-right text-emerald-800">${fmt(tot.recoveryPA)}</td>
-                    <td class="px-3 py-2.5 text-right text-red-800">${fmt(tot.overduePA)}</td>
-                    <td class="px-3 py-2.5 text-right">${fmt(tot.notYetDuePA)}</td>
-                    <td class="px-3 py-2.5 text-right text-red-800">${fmt(tot.overdueClients)}</td>
-                    <td class="px-3 py-2.5 text-right text-[#b85a08]">${fmtPct(tot.pct)}</td>
-                </tr>`;
+                thead.innerHTML = `<tr><th class="px-3 py-3 font-bold">Zone</th><th class="px-3 py-3 font-bold">District</th><th class="px-3 py-3 font-bold text-right">Disb. (PA)</th><th class="px-3 py-3 font-bold text-right">Dues (PA)</th><th class="px-3 py-3 font-bold text-right">Recovery (PA)</th><th class="px-3 py-3 font-bold text-right">Over Due (PA)</th><th class="px-3 py-3 font-bold text-right">Not Yet Due (PA)</th><th class="px-3 py-3 font-bold text-right">OD Clients</th><th class="px-3 py-3 font-bold text-right bg-[#fff3e4] text-[#b85a08]">PAR %</th></tr>`;
+                tbody.innerHTML = slots.map(s => {
+                    const r = summarizeBranches(getSlotBranches(s));
+                    return `<tr class="hover:bg-[#fff5eb]"><td class="px-3 py-2.5 text-xs font-bold">${s.zone === 'SUK' ? 'Sukkur' : 'Hyderabad'}</td><td class="px-3 py-2.5 font-bold">${s.num}. ${s.name}</td><td class="px-3 py-2.5 text-right">${fmt(r.disbPA)}</td><td class="px-3 py-2.5 text-right">${fmt(r.duesPA)}</td><td class="px-3 py-2.5 text-right text-emerald-700">${fmt(r.recoveryPA)}</td><td class="px-3 py-2.5 text-right font-bold text-red-700">${fmt(r.overduePA)}</td><td class="px-3 py-2.5 text-right">${fmt(r.notYetDuePA)}</td><td class="px-3 py-2.5 text-right font-bold">${fmt(r.overdueClients)}</td><td class="px-3 py-2.5 text-right font-extrabold bg-[#fff3e4] text-[#b85a08] whitespace-nowrap">${fmtPct(r.pct)}${getRiskBadge(r.pct)}</td></tr>`;
+                }).join('') + `<tr class="bg-[#fff3e4] border-t-2 border-[#b85a08] font-extrabold text-[#2b2118]"><td class="px-3 py-2.5" colspan="2">GRAND TOTAL</td><td class="px-3 py-2.5 text-right">${fmt(tot.disbPA)}</td><td class="px-3 py-2.5 text-right">${fmt(tot.duesPA)}</td><td class="px-3 py-2.5 text-right text-emerald-800">${fmt(tot.recoveryPA)}</td><td class="px-3 py-2.5 text-right text-red-800">${fmt(tot.overduePA)}</td><td class="px-3 py-2.5 text-right">${fmt(tot.notYetDuePA)}</td><td class="px-3 py-2.5 text-right text-red-800">${fmt(tot.overdueClients)}</td><td class="px-3 py-2.5 text-right text-[#b85a08]">${fmtPct(tot.pct)}</td></tr>`;
             }
         }
 
         function exportCSV() {
-            const slots = getVisibleSlots();
-            const rows = slots.flatMap(s => getSlotBranches(s));
+            const rows = getVisibleSlots().flatMap(s => getSlotBranches(s));
             if (rows.length === 0) { showToast('No data loaded to export.', 'error'); return; }
             let csv = 'Zone,District,Branch,Loans,Disbursement (PA),Dues (PA),Recovery (PA),Over Due (PA),Not Yet Due (PA),OD Clients\n';
-            rows.forEach(r => {
-                csv += `${r.zone},"${r.district}","${r.branch}",${r.loans},${r.disbPA},${r.duesPA},${r.recoveryPA},${r.overduePA},${r.notYetDuePA},${r.overdueClients}\n`;
-            });
+            rows.forEach(r => { csv += `${r.zone},"${r.district}","${r.branch}",${r.loans},${r.disbPA},${r.duesPA},${r.recoveryPA},${r.overduePA},${r.notYetDuePA},${r.overdueClients}\n`; });
             const blob = new Blob([csv], { type: 'text/csv' });
             const a = document.createElement('a');
             a.href = URL.createObjectURL(blob);
@@ -3062,22 +2497,17 @@ th, td { border-bottom: 1px solid #f2e8dc; }
             a.click();
         }
 
-
         const odBarValuePlugin = {
             id: 'odBarValuePlugin',
             afterDatasetsDraw(chart) {
                 if (chart.canvas && chart.canvas.id !== 'chartYearlyODBranches') return;
                 const { ctx } = chart;
-                ctx.save();
-                ctx.font = '800 11px Inter, sans-serif';
-                ctx.fillStyle = '#1f160e';
-                ctx.textBaseline = 'middle';
+                ctx.save(); ctx.font = '800 11px Inter, sans-serif'; ctx.fillStyle = '#1f160e'; ctx.textBaseline = 'middle';
                 chart.data.datasets.forEach((ds, di) => {
                     const meta = chart.getDatasetMeta(di);
                     meta.data.forEach((bar, idx) => {
                         const val = Number(ds.data[idx] || 0);
-                        if (val <= 0) return;
-                        ctx.fillText(Number(val).toLocaleString('en-US'), bar.x + 6, bar.y);
+                        if (val > 0) ctx.fillText(Number(val).toLocaleString('en-US'), bar.x + 6, bar.y);
                     });
                 });
                 ctx.restore();
@@ -3085,23 +2515,14 @@ th, td { border-bottom: 1px solid #f2e8dc; }
         };
         if (window.Chart) Chart.register(odBarValuePlugin);
 
-
         function getChartThemeOptions(extra = {}) {
             const isPres = document.body.classList.contains('presentation-mode');
-            const tickColor = '#2b2118';
-            const gridColor = 'rgba(110, 51, 3, 0.14)';
-            const legendColor = '#1f160e';
             const base = {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: {
-                        labels: { color: legendColor, font: { weight: '800', size: isPres ? 12.5 : 11 } }
-                    }
-                },
+                responsive: true, maintainAspectRatio: false,
+                plugins: { legend: { labels: { color: '#1f160e', font: { weight: '800', size: isPres ? 12.5 : 11 } } } },
                 scales: {
-                    x: { ticks: { color: tickColor, font: { weight: '700', size: isPres ? 11.5 : 10 } }, grid: { color: gridColor } },
-                    y: { ticks: { color: tickColor, font: { weight: '700', size: isPres ? 11.5 : 10 } }, grid: { color: gridColor } }
+                    x: { ticks: { color: '#2b2118', font: { weight: '700', size: isPres ? 11.5 : 10 } }, grid: { color: 'rgba(110, 51, 3, 0.14)' } },
+                    y: { ticks: { color: '#2b2118', font: { weight: '700', size: isPres ? 11.5 : 10 } }, grid: { color: 'rgba(110, 51, 3, 0.14)' } }
                 }
             };
             return Object.assign({}, base, extra, {
@@ -3112,71 +2533,40 @@ th, td { border-bottom: 1px solid #f2e8dc; }
 
         function togglePresentationMode() {
             const active = document.body.classList.toggle('presentation-mode');
-            if (active && document.documentElement.requestFullscreen) {
-                document.documentElement.requestFullscreen().catch(() => {});
-            } else if (!active && document.fullscreenElement && document.exitFullscreen) {
-                document.exitFullscreen().catch(() => {});
-            }
-            if (window.Chart) {
-                Chart.defaults.color = '#2b2118';
-                Chart.defaults.borderColor = active ? 'rgba(255,240,210,0.18)' : 'rgba(110,51,3,0.12)';
-            }
+            if (active && document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(() => {});
+            else if (!active && document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
             if (!document.getElementById('panel-analytics').classList.contains('hidden')) renderCharts();
             if (!document.getElementById('panel-yearly').classList.contains('hidden')) renderYearlyDashboard();
             showToast(active ? 'Projector / Presentation Mode ON (Press ESC to exit).' : 'Exited Presentation Mode.', 'success');
         }
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && document.body.classList.contains('presentation-mode')) {
-                togglePresentationMode();
-            }
-        });
-
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document.body.classList.contains('presentation-mode')) togglePresentationMode(); });
 
         let pendingHardRefreshAfterClear = false;
-
         function refreshDashboardData() {
             const icon = document.getElementById('refreshIcon');
-            if (icon) {
-                icon.style.transition = 'transform 0.55s ease';
-                icon.style.transform = 'rotate(360deg)';
-                setTimeout(() => { icon.style.transform = 'rotate(0deg)'; }, 600);
-            }
-
-            // Check if all slots & HO reports are empty (e.g., after Clear All) -> reload page cleanly
+            if (icon) { icon.style.transition = 'transform 0.55s ease'; icon.style.transform = 'rotate(360deg)'; setTimeout(() => { icon.style.transform = 'rotate(0deg)'; }, 600); }
             const hasAnySlotData = districtSlots.some(s => Array.isArray(s.branches) && s.branches.length > 0);
             const hasHO = Boolean(hoReportData || hoYearlyReportData);
             if (pendingHardRefreshAfterClear || (!hasAnySlotData && !hasHO)) {
                 pendingHardRefreshAfterClear = false;
-                try {
-                    sessionStorage.setItem('srso_refreshed_toast', 'Page refreshed (clean empty state).');
-                } catch (_) {}
+                try { sessionStorage.setItem('srso_refreshed_toast', 'Page refreshed (clean empty state).'); } catch (_) {}
                 window.location.reload();
                 return;
             }
-
-            // Reload from storage, deduplicate & re-render all views, active charts, map, reconciliation & PAR
             loadStorage();
             districtSlots.forEach(s => dedupeSlotBranches(s));
             saveStorage();
             renderAll();
             autoLoadRemoteDataJSON();
-
-            if (!document.getElementById('panel-analytics').classList.contains('hidden')) {
-                renderCharts();
-            }
-            if (!document.getElementById('panel-yearly').classList.contains('hidden')) {
-                renderYearlyDashboard();
-            }
-            if (!document.getElementById('panel-reconcile').classList.contains('hidden')) {
-                renderReconciliation();
-            }
-            if (!document.getElementById('panel-par').classList.contains('hidden')) {
-                renderPARReport();
-            }
+            if (!document.getElementById('panel-analytics').classList.contains('hidden')) renderCharts();
+            if (!document.getElementById('panel-yearly').classList.contains('hidden')) renderYearlyDashboard();
+            if (!document.getElementById('panel-reconcile').classList.contains('hidden')) renderReconciliation();
+            if (!document.getElementById('panel-par').classList.contains('hidden')) renderPARReport();
             updatePKTClock();
             showToast('Data refreshed & all KPIs, charts, map, and reports updated.', 'success');
         }
 
+        syncWhatsAppLinks('Head Office');
         loadStorage();
         renderAll();
         autoLoadRemoteDataJSON();
@@ -3192,6 +2582,29 @@ th, td { border-bottom: 1px solid #f2e8dc; }
         <button onclick="togglePresentationMode()" class="px-4 py-2 rounded-xl bg-[#e3e04b] hover:bg-[#cfcc36] text-[#241d04] text-xs font-extrabold shadow-xl">
             Exit Projector Mode (ESC)
         </button>
+    </div>
+
+    <div id="adminLoginModal" class="hidden fixed inset-0 z-[10000] flex items-center justify-center bg-black/60 p-4" style="backdrop-filter: blur(3px);">
+        <div class="bg-white rounded-2xl shadow-2xl border-2 border-[#b85a08] w-full max-w-sm overflow-hidden">
+            <div class="srso-gradient px-5 py-3.5 text-white flex items-center justify-between">
+                <h3 id="adminModalTitle" class="text-sm font-extrabold">Admin Login Required</h3>
+                <button type="button" id="adminModalCloseBtn" class="text-white/90 hover:text-white text-xl font-bold leading-none">&times;</button>
+            </div>
+            <form id="adminLoginForm" class="p-5 space-y-3">
+                <div>
+                    <label for="adminModalUser" class="block text-xs font-bold text-[#4a321c] mb-1">Admin Username</label>
+                    <input type="text" id="adminModalUser" autocomplete="username" required class="w-full px-3 py-2 text-sm border border-[#d6b38c] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#b85a08] text-[#2b2118]" placeholder="Enter username">
+                </div>
+                <div>
+                    <label for="adminModalPass" class="block text-xs font-bold text-[#4a321c] mb-1">Admin Password</label>
+                    <input type="password" id="adminModalPass" autocomplete="current-password" required class="w-full px-3 py-2 text-sm border border-[#d6b38c] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#b85a08] text-[#2b2118]" placeholder="••••••••">
+                </div>
+                <div class="flex items-center justify-end gap-2 pt-2">
+                    <button type="button" id="adminModalCancelBtn" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-[#f5ede3] hover:bg-[#eadbc8] text-[#4a321c]">Cancel</button>
+                    <button type="submit" class="srso-primary-btn px-4 py-2 rounded-xl text-xs font-extrabold shadow">Unlock</button>
+                </div>
+            </form>
+        </div>
     </div>
 </body>
 </html>
