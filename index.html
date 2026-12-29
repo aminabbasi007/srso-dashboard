@@ -1509,52 +1509,66 @@
             }
 
             if (mapViewMode === 'branch') {
-                const branchSvg = [];
-                const branchItems = [];
-                slots.forEach((s, si) => {
+                const branchNodes = [];
+                slots.forEach(s => {
                     const brs = getSlotBranches(s);
-                    brs.forEach((b, bi) => {
+                    if (!brs.length) return;
+                    const count = brs.length;
+                    brs.forEach((b, idx) => {
+                        const angle = (2 * Math.PI * idx) / Math.max(1, count);
+                        const radius = count === 1 ? 0 : Math.min(34, 14 + count * 3.2);
+                        const bx = Math.max(40, Math.min(720, s.x + Math.cos(angle) * radius));
+                        const by = Math.max(35, Math.min(595, s.y + Math.sin(angle) * radius));
                         const pct = b.duesPA > 0 ? (b.overduePA / b.duesPA) * 100 : 0;
-                        const angle = (bi / Math.max(1, brs.length)) * Math.PI * 2;
-                        const radius = 12 + (bi % 3) * 8;
-                        const bx = s.x + Math.cos(angle) * radius;
-                        const by = s.y + Math.sin(angle) * radius;
                         const col = getHexColor(pct, true);
-                        const isVeryHigh = pct > 10;
-                        const isHigh = pct > 5 && pct <= 10;
-                        const branchName = b.branch || `Branch ${bi + 1}`;
-                        const shortName = String(branchName)
-                            .replace(/\b(branch|field\s*unit|unit|srso)\b/gi, '')
-                            .trim()
-                            .slice(0, 11) || `B${bi + 1}`;
-                        const payload = encodeURIComponent(JSON.stringify({
-                            title: `${branchName} (${s.name})`,
-                            subtitle: `${s.zone} • Loans: ${fmt(b.loans)}`,
-                            pct,
-                            overdueClients: b.overdueClients || 0,
-                            overduePA: b.overduePA || 0
-                        }));
-                        branchSvg.push(`
-                            <g class="branch-map-node" onclick="openBranchDetail('${s.id}', decodeURIComponent('${encodeURIComponent(branchName)}'))" onmouseenter="showMapBubbleTooltip(event,'${payload}')" onmousemove="moveMapBubbleTooltip(event)" onmouseleave="hideMapBubbleTooltip()">
-                                ${isVeryHigh ? `<circle cx="${bx}" cy="${by}" r="6.5" fill="none" stroke="#dc2626" stroke-width="1.8" class="branch-ping-ring" style="animation-delay:${(si * 0.08 + bi * 0.05).toFixed(2)}s"/>` : ''}
-                                <circle cx="${bx}" cy="${by}" r="${isVeryHigh ? 5.2 : 4}" fill="${col}" stroke="#fff" stroke-width="1.3" class="branch-node-anim" style="animation-delay:${(bi * 0.12).toFixed(2)}s"/>
-                                <text x="${bx}" y="${by - 7}" text-anchor="middle" fill="${isVeryHigh ? '#991b1b' : (isHigh ? '#9a3412' : '#2b2118')}" font-size="6.4" font-weight="${isVeryHigh ? '900' : '700'}" style="paint-order:stroke;stroke:#fffdf8;stroke-width:2px;">${escHtmlAttr(shortName)}</text>
-                            </g>
-                        `);
-                        branchItems.push({
-                            slotId: s.id,
-                            slotNum: s.num,
-                            district: s.name,
-                            zone: s.zone,
-                            branch: branchName,
-                            loans: b.loans || 0,
-                            overdueClients: b.overdueClients || 0,
-                            overduePA: b.overduePA || 0,
-                            pct
-                        });
+                        branchNodes.push({ slot: s, branch: b, bx, by, pct, col, idx });
                     });
                 });
-                nodesLayer.innerHTML = branchSvg.join('') || `<text x="380" y="330" text-anchor="middle" fill="#6e5d4f" font-size="14" font-weight="700">No branch data loaded yet</text>`;
+
+                const districtBaseSvg = slots.map(s => `
+                    <g opacity="0.55" class="cursor-pointer" onclick="openDistrictBranches('${s.id}')">
+                        <circle cx="${s.x}" cy="${s.y}" r="14" fill="none" stroke="#8c6d3f" stroke-width="1.2" stroke-dasharray="3 3"/>
+                        <text x="${s.x}" y="${s.y - 18}" text-anchor="middle" fill="#5c4324" font-size="7.5" font-weight="700">${escHtmlAttr(s.name)}</text>
+                    </g>`).join('');
+
+                const branchSvg = branchNodes.map(n => {
+                    const isVeryHigh = n.pct > 10;
+                    const isHigh = n.pct > 5 && n.pct <= 10;
+                    const shouldAnimate = isVeryHigh || isHigh;
+                    const delay = ((n.idx * 0.23) % 2.1).toFixed(2);
+                    const branchName = n.branch.branch || `Branch ${n.idx + 1}`;
+                    const safeTitle = escHtmlAttr(`${branchName} (${n.slot.name}) — OD ${fmtPct(n.pct)}`);
+                    const payloadB = encodeURIComponent(JSON.stringify({
+                        title: branchName,
+                        subtitle: `${n.slot.num}. ${n.slot.name} (${n.slot.zone})`,
+                        pct: n.pct,
+                        overdueClients: n.branch.overdueClients || 0,
+                        overduePA: n.branch.overduePA || 0
+                    }));
+                    return `<g class="branch-map-node" onclick="openBranchDetail('${n.slot.id}', decodeURIComponent('${encodeURIComponent(branchName)}'))" onmouseenter="showMapBubbleTooltip(event, '${payloadB}')" onmousemove="moveMapBubbleTooltip(event)" onmouseleave="hideMapBubbleTooltip()">
+                        <title>${safeTitle}</title>
+                        ${shouldAnimate ? `<circle cx="${n.bx}" cy="${n.by}" r="${isVeryHigh ? 10 : 8}" fill="none" stroke="${n.col}" stroke-width="1.8" class="branch-ping-ring" style="animation-delay:${delay}s"/>` : ''}
+                        ${isVeryHigh ? `<circle cx="${n.bx}" cy="${n.by}" r="13" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4 3" class="vvip-radar-ring"/>` : ''}
+                        <g class="${shouldAnimate ? 'branch-node-anim' : ''}" style="${shouldAnimate ? `animation-delay:${delay}s` : ''}">
+                            <circle cx="${n.bx}" cy="${n.by}" r="${isVeryHigh ? 6.5 : (isHigh ? 5.8 : 4.8)}" fill="${n.col}" stroke="#ffffff" stroke-width="1.6"/>
+                        </g>
+                        <text x="${n.bx}" y="${n.by + 13}" text-anchor="middle" fill="${isVeryHigh ? '#b91c1c' : (isHigh ? '#c2410c' : '#2b2118')}" font-size="6.8" font-weight="800">${escHtmlAttr(branchName.replace(/-FU$/i, ''))}</text>
+                    </g>`;
+                }).join('');
+
+                nodesLayer.innerHTML = districtBaseSvg + branchSvg;
+
+                const branchItems = branchNodes.map(n => ({
+                    slotId: n.slot.id,
+                    slotNum: n.slot.num,
+                    district: n.slot.name,
+                    zone: n.slot.zone,
+                    branch: n.branch.branch || `Branch ${n.idx + 1}`,
+                    overdueClients: n.branch.overdueClients || 0,
+                    overduePA: n.branch.overduePA || 0,
+                    pct: n.pct,
+                    col: n.col
+                }));
 
                 branchItems.sort((a, b) => b.pct - a.pct || b.overdueClients - a.overdueClients);
                 listEl.innerHTML = branchItems.length ? branchItems.map((item, idx) => {
@@ -1565,9 +1579,12 @@
                         : (isHigh ? 'high-risk-card-pulse border-orange-500' : 'border-[#e6d8c5] bg-[#fcf9f5]');
                     return `
                         <button onclick="openBranchDetail('${item.slotId}', decodeURIComponent('${encodeURIComponent(item.branch)}'))" class="w-full text-left p-2.5 rounded-xl border ${cardClass} flex items-center justify-between gap-2 transition">
-                            <div class="min-w-0">
-                                <div class="text-[11px] font-bold text-[#2b2118] truncate">${idx + 1}. ${escHtmlAttr(item.branch)}</div>
-                                <div class="text-[10px] text-[#6e5d4f] truncate">${item.slotNum}. ${escHtmlAttr(item.district)} (${item.zone}) • OD Cl: ${fmt(item.overdueClients)}</div>
+                            <div class="flex items-center gap-2 min-w-0">
+                                <span class="w-2.5 h-2.5 rounded-full shrink-0 ${isVeryHigh ? 'emergency-badge' : ''}" style="background:${item.col}"></span>
+                                <div class="min-w-0">
+                                    <div class="text-[11px] font-bold text-[#2b2118] truncate">${idx + 1}. ${escHtmlAttr(item.branch)}</div>
+                                    <div class="text-[10px] text-[#6e5d4f] truncate">${item.slotNum}. ${escHtmlAttr(item.district)} (${item.zone}) • OD Cl: ${fmt(item.overdueClients)}</div>
+                                </div>
                             </div>
                             <div class="flex items-center gap-1.5 shrink-0">
                                 ${isVeryHigh ? '<span class="emergency-badge px-1.5 py-0.5 rounded-full bg-red-600 text-white text-[9px] font-extrabold">EMERGENCY</span>' : ''}
@@ -1576,62 +1593,63 @@
                         </button>
                     `;
                 }).join('') : '<div class="p-4 text-center text-xs text-[#6e5d4f] rounded-xl border border-[#e6d8c5] bg-[#fcf9f5]">No branch data loaded yet.</div>';
-            } else {
-                nodesLayer.innerHTML = slots.map(s => {
-                    const brs = getSlotBranches(s);
-                    const has = brs.length > 0;
-                    const sm = has ? summarizeBranches(brs) : { pct: 0, overdueClients: 0, overduePA: 0 };
-                    const col = getHexColor(sm.pct, has);
-                    const isVeryHigh = has && sm.pct > 10;
-                    const isHigh = has && sm.pct > 5 && sm.pct <= 10;
-                    const payload = encodeURIComponent(JSON.stringify({
-                        title: `${s.num}. ${s.name}`,
-                        subtitle: `${s.zone} • ${brs.length} Branches`,
-                        pct: sm.pct,
-                        overdueClients: sm.overdueClients,
-                        overduePA: sm.overduePA
-                    }));
-
-                    const emergencySvg = isVeryHigh ? `
-                        <circle cx="${s.x}" cy="${s.y}" r="11" fill="none" stroke="#dc2626" stroke-width="2.4" class="high-risk-pulse-ring"/>
-                        <circle cx="${s.x}" cy="${s.y}" r="11" fill="none" stroke="#ef4444" stroke-width="2" class="high-risk-pulse-ring-delayed"/>
-                        <circle cx="${s.x}" cy="${s.y}" r="16" fill="none" stroke="#991b1b" stroke-width="1.6" stroke-dasharray="5 4" class="vvip-radar-ring"/>
-                    ` : (isHigh ? `
-                        <circle cx="${s.x}" cy="${s.y}" r="11" fill="none" stroke="#ea580c" stroke-width="2" class="high-risk-alert-ring"/>
-                    ` : '');
-
-                    return `
-                        <g class="sindh-district-node" onclick="openDistrictBranches('${s.id}')" onmouseenter="showMapBubbleTooltip(event,'${payload}')" onmousemove="moveMapBubbleTooltip(event)" onmouseleave="hideMapBubbleTooltip()">
-                            ${emergencySvg}
-                            <circle cx="${s.x}" cy="${s.y}" r="${has ? 9.5 : 7}" fill="${col}" stroke="#fff" stroke-width="2.2" class="${isVeryHigh ? 'very-high-dot-beat' : (isHigh ? 'high-risk-dot-pulse' : '')}"/>
-                            <text x="${s.x}" y="${s.y - 14}" text-anchor="middle" fill="${isVeryHigh ? '#991b1b' : '#2b2118'}" font-size="8.8" font-weight="800">${s.name}</text>
-                        </g>
-                    `;
-                }).join('');
-
-                listEl.innerHTML = slots.map(s => {
-                    const brs = getSlotBranches(s);
-                    const has = brs.length > 0;
-                    const sm = has ? summarizeBranches(brs) : { pct: 0, overdueClients: 0 };
-                    const isVeryHigh = has && sm.pct > 10;
-                    const isHigh = has && sm.pct > 5 && sm.pct <= 10;
-                    const cardClass = isVeryHigh
-                        ? 'very-high-card-pulse border-red-600'
-                        : (isHigh ? 'high-risk-card-pulse border-orange-500' : 'border-[#e6d8c5] bg-[#fcf9f5]');
-                    return `
-                        <button onclick="openDistrictBranches('${s.id}')" class="w-full text-left p-2.5 rounded-xl border ${cardClass} flex items-center justify-between gap-2 transition">
-                            <div class="min-w-0">
-                                <div class="text-[11px] font-bold text-[#2b2118] truncate">${s.num}. ${s.name}</div>
-                                <div class="text-[10px] text-[#6e5d4f]">${has ? `${brs.length} br • OD Cl: ${fmt(sm.overdueClients)}` : 'Pending PDF'}</div>
-                            </div>
-                            <div class="flex items-center gap-1.5 shrink-0">
-                                ${isVeryHigh ? '<span class="emergency-badge px-1.5 py-0.5 rounded-full bg-red-600 text-white text-[9px] font-extrabold">EMERGENCY</span>' : ''}
-                                <span class="text-[11px] font-extrabold ${isVeryHigh ? 'text-red-700' : 'text-[#2b2118]'}">${has ? fmtPct(sm.pct) : '—'}</span>
-                            </div>
-                        </button>
-                    `;
-                }).join('');
+                return;
             }
+
+            nodesLayer.innerHTML = slots.map(s => {
+                const brs = getSlotBranches(s);
+                const has = brs.length > 0;
+                const sm = has ? summarizeBranches(brs) : { pct: 0, overdueClients: 0, overduePA: 0 };
+                const col = getHexColor(sm.pct, has);
+                const isVeryHigh = has && sm.pct > 10;
+                const isHighRisk = has && sm.pct > 5 && sm.pct <= 10;
+                const payload = encodeURIComponent(JSON.stringify({
+                    title: `${s.num}. ${s.name}`,
+                    subtitle: `${s.zone} • ${brs.length} Branches`,
+                    pct: sm.pct,
+                    overdueClients: sm.overdueClients,
+                    overduePA: sm.overduePA
+                }));
+
+                const emergencySvg = isVeryHigh ? `
+                    <circle cx="${s.x}" cy="${s.y}" r="11" fill="none" stroke="#dc2626" stroke-width="2.4" class="high-risk-pulse-ring"/>
+                    <circle cx="${s.x}" cy="${s.y}" r="11" fill="none" stroke="#ef4444" stroke-width="2" class="high-risk-pulse-ring-delayed"/>
+                    <circle cx="${s.x}" cy="${s.y}" r="16" fill="none" stroke="#991b1b" stroke-width="1.6" stroke-dasharray="5 4" class="vvip-radar-ring"/>
+                ` : (isHighRisk ? `
+                    <circle cx="${s.x}" cy="${s.y}" r="11" fill="none" stroke="#ea580c" stroke-width="2" class="high-risk-alert-ring"/>
+                ` : '');
+
+                return `
+                    <g class="sindh-district-node" onclick="openDistrictBranches('${s.id}')" onmouseenter="showMapBubbleTooltip(event,'${payload}')" onmousemove="moveMapBubbleTooltip(event)" onmouseleave="hideMapBubbleTooltip()">
+                        ${emergencySvg}
+                        <circle cx="${s.x}" cy="${s.y}" r="${has ? 9.5 : 7}" fill="${col}" stroke="#fff" stroke-width="2.2" class="${isVeryHigh ? 'very-high-dot-beat' : (isHighRisk ? 'high-risk-dot-pulse' : '')}"/>
+                        <text x="${s.x}" y="${s.y - 14}" text-anchor="middle" fill="${isVeryHigh ? '#991b1b' : '#2b2118'}" font-size="8.8" font-weight="800">${s.name}</text>
+                    </g>
+                `;
+            }).join('');
+
+            listEl.innerHTML = slots.map(s => {
+                const brs = getSlotBranches(s);
+                const has = brs.length > 0;
+                const sm = has ? summarizeBranches(brs) : { pct: 0, overdueClients: 0 };
+                const isVeryHigh = has && sm.pct > 10;
+                const isHighRisk = has && sm.pct > 5 && sm.pct <= 10;
+                const cardClass = isVeryHigh
+                    ? 'very-high-card-pulse border-red-600'
+                    : (isHighRisk ? 'high-risk-card-pulse border-orange-500' : 'border-[#e6d8c5] bg-[#fcf9f5]');
+                return `
+                    <button onclick="openDistrictBranches('${s.id}')" class="w-full text-left p-2.5 rounded-xl border ${cardClass} flex items-center justify-between gap-2 transition">
+                        <div class="min-w-0">
+                            <div class="text-[11px] font-bold text-[#2b2118] truncate">${s.num}. ${s.name}</div>
+                            <div class="text-[10px] text-[#6e5d4f]">${has ? `${brs.length} br • OD Cl: ${fmt(sm.overdueClients)}` : 'Pending PDF'}</div>
+                        </div>
+                        <div class="flex items-center gap-1.5 shrink-0">
+                            ${isVeryHigh ? '<span class="emergency-badge px-1.5 py-0.5 rounded-full bg-red-600 text-white text-[9px] font-extrabold">EMERGENCY</span>' : ''}
+                            <span class="text-[11px] font-extrabold ${isVeryHigh ? 'text-red-700' : 'text-[#2b2118]'}">${has ? fmtPct(sm.pct) : '—'}</span>
+                        </div>
+                    </button>
+                `;
+            }).join('');
         }
 
         async function handleHOReportUpload(input) {
